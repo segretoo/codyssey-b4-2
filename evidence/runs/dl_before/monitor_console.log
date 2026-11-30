@@ -1,0 +1,1833 @@
+### 2026-11-13 07:37:23
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [FAIL] not LISTEN
+[WARNING] Firewall (ufw/firewalld) is not active
+[ERROR] Health check failed. Abort.
+(exit=1)
+### 2026-11-13 07:37:24
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.5%
+MEM Usage : 6.3%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.7MB (processes: 2, threads: 2)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 1.5%
+Maximum : 1.5% at 2026-11-13 07:37:25
+Minimum : 1.5% at 2026-11-13 07:37:25
+[Memory]
+Average : 6.3%
+Maximum : 6.3% at 2026-11-13 07:37:25
+Minimum : 6.3% at 2026-11-13 07:37:25
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:25
+Minimum : 32.0% at 2026-11-13 07:37:25
+[Samples]
+Data Points: 1 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:25
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.7MB (processes: 2, threads: 2)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 1.2%
+Maximum : 1.5% at 2026-11-13 07:37:25
+Minimum : 1.0% at 2026-11-13 07:37:26
+[Memory]
+Average : 6.3%
+Maximum : 6.4% at 2026-11-13 07:37:26
+Minimum : 6.3% at 2026-11-13 07:37:25
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:25
+Minimum : 32.0% at 2026-11-13 07:37:25
+[Samples]
+Data Points: 2 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:27
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.7MB (processes: 2, threads: 2)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 1.0%
+Maximum : 1.5% at 2026-11-13 07:37:25
+Minimum : 0.5% at 2026-11-13 07:37:28
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:26
+Minimum : 6.3% at 2026-11-13 07:37:25
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:25
+Minimum : 32.0% at 2026-11-13 07:37:25
+[Samples]
+Data Points: 3 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:29
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.7MB (processes: 2, threads: 2)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.8%
+Maximum : 1.5% at 2026-11-13 07:37:25
+Minimum : 0.0% at 2026-11-13 07:37:30
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:26
+Minimum : 6.3% at 2026-11-13 07:37:25
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:25
+Minimum : 32.0% at 2026-11-13 07:37:25
+[Samples]
+Data Points: 4 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:31
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.5% at 2026-11-13 07:37:25
+Minimum : 0.0% at 2026-11-13 07:37:30
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:26
+Minimum : 6.3% at 2026-11-13 07:37:25
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:25
+Minimum : 32.0% at 2026-11-13 07:37:25
+[Samples]
+Data Points: 5 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:33
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 2.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 1.0%
+Maximum : 2.5% at 2026-11-13 07:37:34
+Minimum : 0.0% at 2026-11-13 07:37:30
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:26
+Minimum : 6.3% at 2026-11-13 07:37:25
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:25
+Minimum : 32.0% at 2026-11-13 07:37:25
+[Samples]
+Data Points: 6 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:34
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.9%
+Maximum : 2.5% at 2026-11-13 07:37:34
+Minimum : 0.0% at 2026-11-13 07:37:30
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:26
+Minimum : 6.3% at 2026-11-13 07:37:25
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:25
+Minimum : 32.0% at 2026-11-13 07:37:25
+[Samples]
+Data Points: 7 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:36
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.8%
+Maximum : 2.5% at 2026-11-13 07:37:34
+Minimum : 0.0% at 2026-11-13 07:37:30
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:26
+Minimum : 6.3% at 2026-11-13 07:37:25
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:25
+Minimum : 32.0% at 2026-11-13 07:37:25
+[Samples]
+Data Points: 8 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:38
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.8%
+Maximum : 2.5% at 2026-11-13 07:37:34
+Minimum : 0.0% at 2026-11-13 07:37:30
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:26
+Minimum : 6.3% at 2026-11-13 07:37:25
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:25
+Minimum : 32.0% at 2026-11-13 07:37:25
+[Samples]
+Data Points: 9 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:40
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 2.5% at 2026-11-13 07:37:34
+Minimum : 0.0% at 2026-11-13 07:37:30
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:26
+Minimum : 6.3% at 2026-11-13 07:37:25
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:25
+Minimum : 32.0% at 2026-11-13 07:37:25
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:41
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 2.5% at 2026-11-13 07:37:34
+Minimum : 0.0% at 2026-11-13 07:37:30
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:26
+Minimum : 6.4% at 2026-11-13 07:37:26
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:26
+Minimum : 32.0% at 2026-11-13 07:37:26
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:43
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.6%
+Maximum : 2.5% at 2026-11-13 07:37:34
+Minimum : 0.0% at 2026-11-13 07:37:30
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:28
+Minimum : 6.4% at 2026-11-13 07:37:28
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:28
+Minimum : 32.0% at 2026-11-13 07:37:28
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:45
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.6%
+Maximum : 2.5% at 2026-11-13 07:37:34
+Minimum : 0.0% at 2026-11-13 07:37:30
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:30
+Minimum : 6.4% at 2026-11-13 07:37:30
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:30
+Minimum : 32.0% at 2026-11-13 07:37:30
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:47
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 2.5% at 2026-11-13 07:37:34
+Minimum : 0.0% at 2026-11-13 07:37:35
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:32
+Minimum : 6.4% at 2026-11-13 07:37:32
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:32
+Minimum : 32.0% at 2026-11-13 07:37:32
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:49
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 2.5% at 2026-11-13 07:37:34
+Minimum : 0.0% at 2026-11-13 07:37:35
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:34
+Minimum : 6.4% at 2026-11-13 07:37:34
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:34
+Minimum : 32.0% at 2026-11-13 07:37:34
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:50
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.6%
+Maximum : 1.5% at 2026-11-13 07:37:52
+Minimum : 0.0% at 2026-11-13 07:37:35
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:35
+Minimum : 6.4% at 2026-11-13 07:37:35
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:35
+Minimum : 32.0% at 2026-11-13 07:37:35
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:52
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.5% at 2026-11-13 07:37:52
+Minimum : 0.0% at 2026-11-13 07:37:41
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:37
+Minimum : 6.4% at 2026-11-13 07:37:37
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:37
+Minimum : 32.0% at 2026-11-13 07:37:37
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:54
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.5% at 2026-11-13 07:37:52
+Minimum : 0.0% at 2026-11-13 07:37:41
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:39
+Minimum : 6.4% at 2026-11-13 07:37:39
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:39
+Minimum : 32.0% at 2026-11-13 07:37:39
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:56
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.5% at 2026-11-13 07:37:52
+Minimum : 0.0% at 2026-11-13 07:37:41
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:41
+Minimum : 6.4% at 2026-11-13 07:37:41
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:41
+Minimum : 32.0% at 2026-11-13 07:37:41
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:58
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.5% at 2026-11-13 07:37:52
+Minimum : 0.0% at 2026-11-13 07:37:50
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:43
+Minimum : 6.4% at 2026-11-13 07:37:43
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:43
+Minimum : 32.0% at 2026-11-13 07:37:43
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:37:59
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.5% at 2026-11-13 07:37:52
+Minimum : 0.0% at 2026-11-13 07:37:50
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:44
+Minimum : 6.4% at 2026-11-13 07:37:44
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:44
+Minimum : 32.0% at 2026-11-13 07:37:44
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:01
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.5% at 2026-11-13 07:37:52
+Minimum : 0.0% at 2026-11-13 07:37:50
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:46
+Minimum : 6.4% at 2026-11-13 07:37:46
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:46
+Minimum : 32.0% at 2026-11-13 07:37:46
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:03
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.5% at 2026-11-13 07:37:52
+Minimum : 0.0% at 2026-11-13 07:37:50
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:48
+Minimum : 6.4% at 2026-11-13 07:37:48
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:48
+Minimum : 32.0% at 2026-11-13 07:37:48
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:05
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.5% at 2026-11-13 07:37:52
+Minimum : 0.0% at 2026-11-13 07:37:50
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:50
+Minimum : 6.4% at 2026-11-13 07:37:50
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:50
+Minimum : 32.0% at 2026-11-13 07:37:50
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:07
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.5% at 2026-11-13 07:37:52
+Minimum : 0.0% at 2026-11-13 07:37:59
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:52
+Minimum : 6.4% at 2026-11-13 07:37:52
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:52
+Minimum : 32.0% at 2026-11-13 07:37:52
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:08
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.6%
+Maximum : 1.0% at 2026-11-13 07:37:53
+Minimum : 0.0% at 2026-11-13 07:37:59
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:53
+Minimum : 6.4% at 2026-11-13 07:37:53
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:53
+Minimum : 32.0% at 2026-11-13 07:37:53
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:10
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.5%
+Maximum : 1.0% at 2026-11-13 07:37:57
+Minimum : 0.0% at 2026-11-13 07:37:59
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:55
+Minimum : 6.4% at 2026-11-13 07:37:55
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:55
+Minimum : 32.0% at 2026-11-13 07:37:55
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:12
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.5%
+Maximum : 1.0% at 2026-11-13 07:37:57
+Minimum : 0.0% at 2026-11-13 07:37:59
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:57
+Minimum : 6.4% at 2026-11-13 07:37:57
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:57
+Minimum : 32.0% at 2026-11-13 07:37:57
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:14
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.5%
+Maximum : 1.0% at 2026-11-13 07:38:06
+Minimum : 0.0% at 2026-11-13 07:37:59
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:37:59
+Minimum : 6.4% at 2026-11-13 07:37:59
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:37:59
+Minimum : 32.0% at 2026-11-13 07:37:59
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:15
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.5%
+Maximum : 1.0% at 2026-11-13 07:38:06
+Minimum : 0.0% at 2026-11-13 07:38:11
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:00
+Minimum : 6.4% at 2026-11-13 07:38:00
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:00
+Minimum : 32.0% at 2026-11-13 07:38:00
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:17
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.6%
+Maximum : 1.0% at 2026-11-13 07:38:06
+Minimum : 0.0% at 2026-11-13 07:38:11
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:02
+Minimum : 6.4% at 2026-11-13 07:38:02
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:02
+Minimum : 32.0% at 2026-11-13 07:38:02
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:19
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.6%
+Maximum : 1.0% at 2026-11-13 07:38:06
+Minimum : 0.0% at 2026-11-13 07:38:11
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:04
+Minimum : 6.4% at 2026-11-13 07:38:04
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:04
+Minimum : 32.0% at 2026-11-13 07:38:04
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:21
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.5% at 2026-11-13 07:38:22
+Minimum : 0.0% at 2026-11-13 07:38:11
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:06
+Minimum : 6.4% at 2026-11-13 07:38:06
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:06
+Minimum : 32.0% at 2026-11-13 07:38:06
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:23
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.6%
+Maximum : 1.5% at 2026-11-13 07:38:22
+Minimum : 0.0% at 2026-11-13 07:38:11
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:08
+Minimum : 6.4% at 2026-11-13 07:38:08
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:08
+Minimum : 32.0% at 2026-11-13 07:38:08
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:24
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.5% at 2026-11-13 07:38:22
+Minimum : 0.0% at 2026-11-13 07:38:11
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:09
+Minimum : 6.4% at 2026-11-13 07:38:09
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:09
+Minimum : 32.0% at 2026-11-13 07:38:09
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:26
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.5% at 2026-11-13 07:38:22
+Minimum : 0.0% at 2026-11-13 07:38:11
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:11
+Minimum : 6.4% at 2026-11-13 07:38:11
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:11
+Minimum : 32.0% at 2026-11-13 07:38:11
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:28
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.8%
+Maximum : 1.5% at 2026-11-13 07:38:22
+Minimum : 0.0% at 2026-11-13 07:38:27
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:13
+Minimum : 6.4% at 2026-11-13 07:38:13
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:13
+Minimum : 32.0% at 2026-11-13 07:38:13
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:30
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.5% at 2026-11-13 07:38:22
+Minimum : 0.0% at 2026-11-13 07:38:27
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:15
+Minimum : 6.4% at 2026-11-13 07:38:15
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:15
+Minimum : 32.0% at 2026-11-13 07:38:15
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:32
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.8%
+Maximum : 1.5% at 2026-11-13 07:38:22
+Minimum : 0.0% at 2026-11-13 07:38:27
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:17
+Minimum : 6.4% at 2026-11-13 07:38:17
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:17
+Minimum : 32.0% at 2026-11-13 07:38:17
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:33
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.8%
+Maximum : 1.5% at 2026-11-13 07:38:22
+Minimum : 0.0% at 2026-11-13 07:38:27
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:18
+Minimum : 6.4% at 2026-11-13 07:38:18
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:18
+Minimum : 32.0% at 2026-11-13 07:38:18
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:35
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.8%
+Maximum : 1.5% at 2026-11-13 07:38:22
+Minimum : 0.0% at 2026-11-13 07:38:27
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:20
+Minimum : 6.4% at 2026-11-13 07:38:20
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:20
+Minimum : 32.0% at 2026-11-13 07:38:20
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:37
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.8%
+Maximum : 1.5% at 2026-11-13 07:38:22
+Minimum : 0.0% at 2026-11-13 07:38:27
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:22
+Minimum : 6.4% at 2026-11-13 07:38:22
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:22
+Minimum : 32.0% at 2026-11-13 07:38:22
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:39
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.5% at 2026-11-13 07:38:25
+Minimum : 0.0% at 2026-11-13 07:38:27
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:24
+Minimum : 6.4% at 2026-11-13 07:38:24
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:24
+Minimum : 32.0% at 2026-11-13 07:38:24
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:41
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.5% at 2026-11-13 07:38:25
+Minimum : 0.0% at 2026-11-13 07:38:27
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:25
+Minimum : 6.4% at 2026-11-13 07:38:25
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:25
+Minimum : 32.0% at 2026-11-13 07:38:25
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:42
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.0% at 2026-11-13 07:38:29
+Minimum : 0.0% at 2026-11-13 07:38:27
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:27
+Minimum : 6.4% at 2026-11-13 07:38:27
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:27
+Minimum : 32.0% at 2026-11-13 07:38:27
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:44
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.0% at 2026-11-13 07:38:29
+Minimum : 0.0% at 2026-11-13 07:38:31
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:29
+Minimum : 6.4% at 2026-11-13 07:38:29
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:29
+Minimum : 32.0% at 2026-11-13 07:38:29
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:46
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.0% at 2026-11-13 07:38:33
+Minimum : 0.0% at 2026-11-13 07:38:31
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:31
+Minimum : 6.4% at 2026-11-13 07:38:31
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:31
+Minimum : 32.0% at 2026-11-13 07:38:31
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:48
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.7%
+Maximum : 1.0% at 2026-11-13 07:38:33
+Minimum : 0.0% at 2026-11-13 07:38:40
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:33
+Minimum : 6.4% at 2026-11-13 07:38:33
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:33
+Minimum : 32.0% at 2026-11-13 07:38:33
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:49
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.6%
+Maximum : 1.0% at 2026-11-13 07:38:34
+Minimum : 0.0% at 2026-11-13 07:38:40
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:34
+Minimum : 6.4% at 2026-11-13 07:38:34
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:34
+Minimum : 32.0% at 2026-11-13 07:38:34
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:51
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.6%
+Maximum : 1.0% at 2026-11-13 07:38:36
+Minimum : 0.0% at 2026-11-13 07:38:40
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:36
+Minimum : 6.4% at 2026-11-13 07:38:36
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:36
+Minimum : 32.0% at 2026-11-13 07:38:36
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:53
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.5%
+Maximum : 1.0% at 2026-11-13 07:38:38
+Minimum : 0.0% at 2026-11-13 07:38:40
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:38
+Minimum : 6.4% at 2026-11-13 07:38:38
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:38
+Minimum : 32.0% at 2026-11-13 07:38:38
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:55
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.5%
+Maximum : 1.0% at 2026-11-13 07:38:43
+Minimum : 0.0% at 2026-11-13 07:38:40
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:40
+Minimum : 6.4% at 2026-11-13 07:38:40
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:40
+Minimum : 32.0% at 2026-11-13 07:38:40
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:57
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.0%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.6%
+Maximum : 1.0% at 2026-11-13 07:38:43
+Minimum : 0.0% at 2026-11-13 07:38:45
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:42
+Minimum : 6.4% at 2026-11-13 07:38:42
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:42
+Minimum : 32.0% at 2026-11-13 07:38:42
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:38:58
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.6%
+Maximum : 1.0% at 2026-11-13 07:38:43
+Minimum : 0.0% at 2026-11-13 07:38:45
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:43
+Minimum : 6.4% at 2026-11-13 07:38:43
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:43
+Minimum : 32.0% at 2026-11-13 07:38:43
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-11-13 07:39:00
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24533)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 0.5%
+MEM Usage : 6.4%
+DISK Used : 32%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 19.8MB (processes: 2, threads: 4)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 0.5%
+Maximum : 1.0% at 2026-11-13 07:38:47
+Minimum : 0.0% at 2026-11-13 07:38:45
+[Memory]
+Average : 6.4%
+Maximum : 6.4% at 2026-11-13 07:38:45
+Minimum : 6.4% at 2026-11-13 07:38:45
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:38:45
+Minimum : 32.0% at 2026-11-13 07:38:45
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+2026-11-13 07:39:03 [post] monitor 재실행(종료 후 헬스체크):
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [FAIL] not running
+Checking port 15034... [FAIL] not LISTEN
+[WARNING] Firewall (ufw/firewalld) is not active
+[ERROR] Health check failed. Abort.
+(exit=1)

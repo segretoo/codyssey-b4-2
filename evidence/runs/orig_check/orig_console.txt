@@ -1,0 +1,34 @@
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 24490)
+Checking port 15034... [OK]
+[WARNING] Firewall (ufw/firewalld) is not active
+
+[RESOURCE MONITORING]
+CPU Usage : 1.5%
+MEM Usage : 8.5%
+DISK Used : 32%
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 1.5%
+Maximum : 1.5% at 2026-11-13 07:36:56
+Minimum : 1.5% at 2026-11-13 07:36:56
+[Memory]
+Average : 8.5%
+Maximum : 8.5% at 2026-11-13 07:36:56
+Minimum : 8.5% at 2026-11-13 07:36:56
+[Disk]
+Average : 32.0%
+Maximum : 32.0% at 2026-11-13 07:36:56
+Minimum : 32.0% at 2026-11-13 07:36:56
+[Samples]
+Data Points: 1 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+exit=0
+  PID  PPID   RSS COMMAND
+24490 24487  2232 agent-leak-app-
+24492 24490 197172 agent-leak-app-
+[2026-11-13 07:36:56] PID:24490 CPU:1.5% MEM:8.5% DISK_USED:32%

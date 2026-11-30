@@ -1,0 +1,3 @@
+start=2026-11-13 07:30:19 pid=15001 MEMORY_LIMIT=512 CPU_MAX_OCCUPY=100 MULTI_THREAD_ENABLE=true
+--- 종료 직전 상태 (2026-11-13 07:30:45) reason=process-exited
+end=2026-11-13 07:30:45 runtime=26s exit_code=143 reason=process-exited

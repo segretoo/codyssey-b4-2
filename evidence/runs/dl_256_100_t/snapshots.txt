@@ -1,0 +1,259 @@
+### 2026-11-13 07:30:45  (pids: 15756)
+  PID  PPID NLWP STAT %CPU   RSS COMMAND
+15756 15751    1 R    50.0  2100 agent-leak-app-
+top - 07:30:45 up 16 min,  0 user,  load average: 0.33, 0.11, 0.03
+Threads:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+15756 agent-a+  20   0    2940   2232   1976 S   0.0   0.0   0:00.08 agent-leak-app-
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+15756 15756 S    10.6  2232 do_wait                agent-leak-app-
+
+### 2026-11-13 07:30:46  (pids: 15756,15779)
+  PID  PPID NLWP STAT %CPU   RSS COMMAND
+15756 15751    1 S     4.3  2232 agent-leak-app-
+15779 15756    1 SN    2.2 17900 agent-leak-app-
+top - 07:30:47 up 16 min,  0 user,  load average: 0.30, 0.11, 0.03
+Threads:   2 total,   0 running,   2 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.7 sy,  0.0 ni, 98.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+15779 agent-a+  30  10   48372  43504   9496 S   4.0   0.5   0:00.06 agent-leak-app-
+15756 agent-a+  20   0    2940   2232   1976 S   0.0   0.0   0:00.08 agent-leak-app-
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+15756 15756 S     3.1  2232 do_wait                agent-leak-app-
+15779 15779 SN    2.4 43504 poll_schedule_timeout. agent-leak-app-
+
+### 2026-11-13 07:30:47  (pids: 15756,15779)
+  PID  PPID NLWP STAT %CPU   RSS COMMAND
+15756 15751    1 S     2.2  2232 agent-leak-app-
+15779 15756    1 SN    1.7 43504 agent-leak-app-
+top - 07:30:49 up 16 min,  0 user,  load average: 0.30, 0.11, 0.03
+Threads:   2 total,   0 running,   2 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni, 99.2 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+15756 agent-a+  20   0    2940   2232   1976 S   0.0   0.0   0:00.08 agent-leak-app-
+15779 agent-a+  30  10   48372  43504   9496 S   0.0   0.5   0:00.06 agent-leak-app-
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+15756 15756 S     1.8  2232 do_wait                agent-leak-app-
+15779 15779 SN    1.4 43504 poll_schedule_timeout. agent-leak-app-
+
+### 2026-11-13 07:30:49  (pids: 15756,15779)
+  PID  PPID NLWP STAT %CPU   RSS COMMAND
+15756 15751    1 S     1.4  2232 agent-leak-app-
+15779 15756    1 SN    1.5 69108 agent-leak-app-
+top - 07:30:51 up 16 min,  0 user,  load average: 0.30, 0.11, 0.03
+Threads:   2 total,   0 running,   2 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+15756 agent-a+  20   0    2940   2232   1976 S   0.0   0.0   0:00.08 agent-leak-app-
+15779 agent-a+  30  10   73976  69108   9496 S   0.0   0.8   0:00.08 agent-leak-app-
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+15756 15756 S     1.3  2232 do_wait                agent-leak-app-
+15779 15779 SN    1.3 69108 poll_schedule_timeout. agent-leak-app-
+
+### 2026-11-13 07:30:51  (pids: 15756,15779)
+  PID  PPID NLWP STAT %CPU   RSS COMMAND
+15756 15751    1 S     1.1  2232 agent-leak-app-
+15779 15756    1 SN    1.1 69108 agent-leak-app-
+top - 07:30:53 up 16 min,  0 user,  load average: 0.28, 0.11, 0.03
+Threads:   2 total,   0 running,   2 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+15756 agent-a+  20   0    2940   2232   1976 S   0.0   0.0   0:00.08 agent-leak-app-
+15779 agent-a+  30  10   73976  69108   9496 S   0.0   0.8   0:00.08 agent-leak-app-
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+15756 15756 S     1.0  2232 do_wait                agent-leak-app-
+15779 15779 SN    1.0 69108 poll_schedule_timeout. agent-leak-app-
+
+### 2026-11-13 07:30:53  (pids: 15756,15779)
+  PID  PPID NLWP STAT %CPU   RSS COMMAND
+15756 15751    1 S     0.8  2232 agent-leak-app-
+15779 15756    1 SN    1.0 94712 agent-leak-app-
+top - 07:30:54 up 16 min,  0 user,  load average: 0.28, 0.11, 0.03
+Threads:   2 total,   0 running,   2 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+15756 agent-a+  20   0    2940   2232   1976 S   0.0   0.0   0:00.08 agent-leak-app-
+15779 agent-a+  30  10   99580  94712   9496 S   0.0   1.2   0:00.09 agent-leak-app-
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+15756 15756 S     0.8  2232 do_wait                agent-leak-app-
+15779 15779 SN    0.9 94712 poll_schedule_timeout. agent-leak-app-
+
+### 2026-11-13 07:30:54  (pids: 15756,15779)
+  PID  PPID NLWP STAT %CPU   RSS COMMAND
+15756 15751    1 S     0.7  2232 agent-leak-app-
+15779 15756    1 SN    0.8 94712 agent-leak-app-
+top - 07:30:56 up 16 min,  0 user,  load average: 0.28, 0.11, 0.03
+Threads:   2 total,   0 running,   2 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  1.6 sy,  0.0 ni, 96.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.8 st 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+15779 agent-a+  30  10  125184 120316   9496 S   4.0   1.5   0:00.11 agent-leak-app-
+15756 agent-a+  20   0    2940   2232   1976 S   0.0   0.0   0:00.08 agent-leak-app-
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+15756 15756 S     0.6  2232 do_wait                agent-leak-app-
+15779 15779 SN    0.9 120316 poll_schedule_timeout. agent-leak-app-
+
+### 2026-11-13 07:30:56  (pids: 15756,15779)
+  PID  PPID NLWP STAT %CPU   RSS COMMAND
+15756 15751    1 S     0.6  2232 agent-leak-app-
+15779 15756    1 SN    0.8 120316 agent-leak-app-
+top - 07:30:58 up 16 min,  0 user,  load average: 0.26, 0.11, 0.03
+Threads:   2 total,   0 running,   2 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+15756 agent-a+  20   0    2940   2232   1976 S   0.0   0.0   0:00.08 agent-leak-app-
+15779 agent-a+  30  10  125184 120316   9496 S   0.0   1.5   0:00.11 agent-leak-app-
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+15756 15756 S     0.6  2232 do_wait                agent-leak-app-
+15779 15779 SN    0.8 120316 poll_schedule_timeout. agent-leak-app-
+
+### 2026-11-13 07:30:58  (pids: 15756,15779)
+  PID  PPID NLWP STAT %CPU   RSS COMMAND
+15756 15751    1 S     0.5  2232 agent-leak-app-
+15779 15756    1 SN    0.9 145920 agent-leak-app-
+top - 07:31:00 up 16 min,  0 user,  load average: 0.26, 0.11, 0.03
+Threads:   2 total,   0 running,   2 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+15756 agent-a+  20   0    2940   2232   1976 S   0.0   0.0   0:00.08 agent-leak-app-
+15779 agent-a+  30  10  150788 145920   9496 S   0.0   1.8   0:00.13 agent-leak-app-
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+15756 15756 S     0.5  2232 do_wait                agent-leak-app-
+15779 15779 SN    0.8 145920 poll_schedule_timeout. agent-leak-app-
+
+### 2026-11-13 07:31:00  (pids: 15756,15779)
+  PID  PPID NLWP STAT %CPU   RSS COMMAND
+15756 15751    1 S     0.4  2232 agent-leak-app-
+15779 15756    1 SN    0.8 145920 agent-leak-app-
+top - 07:31:02 up 16 min,  0 user,  load average: 0.26, 0.11, 0.03
+Threads:   2 total,   0 running,   2 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+15756 agent-a+  20   0    2940   2232   1976 S   0.0   0.0   0:00.08 agent-leak-app-
+15779 agent-a+  30  10  150788 145920   9496 S   0.0   1.8   0:00.13 agent-leak-app-
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+15756 15756 S     0.4  2232 do_wait                agent-leak-app-
+15779 15779 SN    0.7 145920 poll_schedule_timeout. agent-leak-app-
+
+### 2026-11-13 07:31:02  (pids: 15756,15779)
+  PID  PPID NLWP STAT %CPU   RSS COMMAND
+15756 15751    1 S     0.4  2232 agent-leak-app-
+15779 15756    1 SN    0.7 171524 agent-leak-app-
+top - 07:31:03 up 16 min,  0 user,  load average: 0.32, 0.12, 0.04
+Threads:   2 total,   0 running,   2 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.8 sy,  0.0 ni, 99.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+15756 agent-a+  20   0    2940   2232   1976 S   0.0   0.0   0:00.08 agent-leak-app-
+15779 agent-a+  30  10  176392 171524   9496 S   0.0   2.1   0:00.14 agent-leak-app-
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+15756 15756 S     0.4  2232 do_wait                agent-leak-app-
+15779 15779 SN    0.7 171524 poll_schedule_timeout. agent-leak-app-
+
+### 2026-11-13 07:31:03  (pids: 15756,15779)
+  PID  PPID NLWP STAT %CPU   RSS COMMAND
+15756 15751    1 S     0.4  2232 agent-leak-app-
+15779 15756    1 SN    0.7 171524 agent-leak-app-
+top - 07:31:05 up 16 min,  0 user,  load average: 0.32, 0.12, 0.04
+Threads:   2 total,   0 running,   2 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.8 sy,  0.8 ni, 98.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+15779 agent-a+  30  10  201996 197128   9496 S   2.0   2.4   0:00.15 agent-leak-app-
+15756 agent-a+  20   0    2940   2232   1976 S   0.0   0.0   0:00.08 agent-leak-app-
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+15756 15756 S     0.3  2232 do_wait                agent-leak-app-
+15779 15779 SN    0.7 197128 poll_schedule_timeout. agent-leak-app-
+
+### 2026-11-13 07:31:05  (pids: 15756,15779)
+  PID  PPID NLWP STAT %CPU   RSS COMMAND
+15756 15751    1 S     0.3  2232 agent-leak-app-
+15779 15756    1 SN    0.6 197128 agent-leak-app-
+top - 07:31:07 up 16 min,  0 user,  load average: 0.29, 0.12, 0.04
+Threads:   2 total,   0 running,   2 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+15756 agent-a+  20   0    2940   2232   1976 S   0.0   0.0   0:00.08 agent-leak-app-
+15779 agent-a+  30  10  201996 197128   9496 S   0.0   2.4   0:00.15 agent-leak-app-
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+15756 15756 S     0.3  2232 do_wait                agent-leak-app-
+15779 15779 SN    0.6 197128 poll_schedule_timeout. agent-leak-app-
+
+### 2026-11-13 07:31:07  (pids: 15756,15779)
+  PID  PPID NLWP STAT %CPU   RSS COMMAND
+15756 15751    1 S     0.3  2232 agent-leak-app-
+15779 15756    1 SN    0.6 197128 agent-leak-app-
+top - 07:31:09 up 16 min,  0 user,  load average: 0.29, 0.12, 0.04
+Threads:   2 total,   0 running,   2 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+15756 agent-a+  20   0    2940   2232   1976 S   0.0   0.0   0:00.08 agent-leak-app-
+15779 agent-a+  30  10  227600 222732   9496 S   0.0   2.7   0:00.17 agent-leak-app-
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+15756 15756 S     0.3  2232 do_wait                agent-leak-app-
+15779 15779 SN    0.7 222732 poll_schedule_timeout. agent-leak-app-
+
+### 2026-11-13 07:31:09  (pids: 15756,15779)
+  PID  PPID NLWP STAT %CPU   RSS COMMAND
+15756 15751    1 S     0.3  2232 agent-leak-app-
+15779 15756    1 SN    0.6 222732 agent-leak-app-
+top - 07:31:11 up 16 min,  0 user,  load average: 0.29, 0.12, 0.04
+Threads:   2 total,   0 running,   2 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.8 sy,  0.0 ni, 99.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+15756 agent-a+  20   0    2940   2232   1976 S   0.0   0.0   0:00.08 agent-leak-app-
+15779 agent-a+  30  10  227600 222732   9496 S   0.0   2.7   0:00.17 agent-leak-app-
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+15756 15756 S     0.3  2232 do_wait                agent-leak-app-
+15779 15779 SN    0.6 222732 poll_schedule_timeout. agent-leak-app-
+
+### 2026-11-13 07:31:11  (pids: 15756,15779)
+  PID  PPID NLWP STAT %CPU   RSS COMMAND
+15756 15751    1 S     0.2  2232 agent-leak-app-
+15779 15756    1 SN    0.7 248336 agent-leak-app-
+top - 07:31:12 up 16 min,  0 user,  load average: 0.27, 0.12, 0.04
+Threads:   2 total,   0 running,   2 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+15756 agent-a+  20   0    2940   2232   1976 S   0.0   0.0   0:00.08 agent-leak-app-
+15779 agent-a+  30  10  253204 248336   9496 S   0.0   3.0   0:00.19 agent-leak-app-
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+15756 15756 S     0.2  2232 do_wait                agent-leak-app-
+15779 15779 SN    0.6 248336 poll_schedule_timeout. agent-leak-app-
+
+### 2026-11-13 07:31:12  (pids: 15756,15779)
+  PID  PPID NLWP STAT %CPU   RSS COMMAND
+15756 15751    1 S     0.2  2232 agent-leak-app-
+15779 15756    1 SN    0.6 248336 agent-leak-app-
+top - 07:31:14 up 16 min,  0 user,  load average: 0.27, 0.12, 0.04
+Threads:   2 total,   0 running,   2 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+15756 agent-a+  20   0    2940   2232   1976 S   0.0   0.0   0:00.08 agent-leak-app-
+15779 agent-a+  30  10  253204 248336   9496 S   0.0   3.0   0:00.19 agent-leak-app-
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+15756 15756 S     0.2  2232 do_wait                agent-leak-app-
+15779 15779 SN    0.6 248336 poll_schedule_timeout. agent-leak-app-
+
+### 2026-11-13 07:31:14  (pids: 15756,15779)
+  PID  PPID NLWP STAT %CPU   RSS COMMAND
+15756 15751    1 S     0.2  2232 agent-leak-app-
+15779 15756    1 SN    0.6 273940 agent-leak-app-
+top - 07:31:16 up 16 min,  0 user,  load average: 0.27, 0.12, 0.04
+Threads:   2 total,   0 running,   2 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni, 99.2 id,  0.8 wa,  0.0 hi,  0.0 si,  0.0 st 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+15756 agent-a+  20   0    2940   2232   1976 S   0.0   0.0   0:00.08 agent-leak-app-
+15779 agent-a+  30  10  278808 273940   9496 S   0.0   3.3   0:00.21 agent-leak-app-
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+15756 15756 S     0.2  2232 do_wait                agent-leak-app-
+15779 15779 SN    0.6 273940 poll_schedule_timeout. agent-leak-app-
+
+### 2026-11-13 07:31:16  (pids: 15756,15779)
+  PID  PPID NLWP STAT %CPU   RSS COMMAND
+15756 15751    1 S     0.2  2232 agent-leak-app-
+15779 15756    1 SN    0.6 273940 agent-leak-app-
+top - 07:31:18 up 16 min,  0 user,  load average: 0.33, 0.13, 0.04
+Threads:   0 total,   0 running,   0 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  2.4 sy,  0.8 ni, 93.5 id,  0.8 wa,  0.0 hi,  0.8 si,  0.8 st 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+
