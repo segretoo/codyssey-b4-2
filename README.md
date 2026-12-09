@@ -67,6 +67,23 @@ cd tools
 
 인자는 `LABEL MEMORY_LIMIT CPU_MAX_OCCUPY MULTI_THREAD_ENABLE [MAXSEC] [STALL_SEC]`입니다. 바이너리는 `$AGENT_HOME/agent-leak-app-x86`(없으면 `APP_BIN`으로 지정)를 쓰고, 결과는 `tools/runs/<label>/`에 쌓입니다. 실행기는 `AGENT_LOG_DIR`을 비우므로 4-1 cron의 `monitor.sh`가 같은 로그에 쓰고 있다면 측정 전에 cron을 멈춰야 합니다.
 
+앱은 실행 조건(일반 계정, 환경변수, `secret.key`, 포트, 로그 권한, 설정 범위)을 부트 시퀀스에서 점검합니다. 이번 실행의 점검 화면입니다 (`evidence/runs/oom_256/app.stdout`).
+
+```
+[1/6] Checking User Account               [OK]
+   ... Running as service user 'agent-admin' (uid=1001)
+[2/6] Verifying Environment Variables     [OK]
+   ... All required Envs correct
+[3/6] Checking Required Files             [OK]
+   ... Verified 'secret.key' with correct key string.
+[4/6] Checking Port Availability          [OK]
+   ... Port 15034 is available.
+[5/6] Verifying Log Permission            [OK]
+   ... Log directory is writable: /var/log/agent-app
+[6/6] Verifying Mission Environment       [OK]
+   ... MEMORY_LIMIT=256MB, CPU_MAX_OCCUPY=100%, MULTI_THREAD_ENABLE=False
+```
+
 ![교착 중 4-1 헬스체크는 정상이지만 스레드는 모두 futex 대기](evidence/charts/03_deadlock.png)
 
 ## 프로젝트 구조
