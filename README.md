@@ -26,10 +26,10 @@
 
 | 장애 | 재현 설정 | 증상 | 조치 후 | 리포트 |
 |---|---|---|---|---|
-| 메모리 누수(OOM) | `MEMORY_LIMIT=256` | 힙이 25MB씩 증가해 39초에 `MemoryGuard`가 SIGKILL(137) | `MEMORY_LIMIT=512`+`CPU_MAX_OCCUPY=50`: 종료 없음, 525MB에서 `cleanup` 반복 | [`01_issue_oom.md`](01_issue_oom.md) |
-| CPU 과점유 | `MEMORY_LIMIT=512`, `CPU_MAX_OCCUPY=100` | 앱 부하 지표가 50%를 넘는 첫 샘플(55.29%)에서 SIGTERM(143), 41초 | `CPU_MAX_OCCUPY=50`: 120초 이상 생존, `Cooldown` 반복 | [`02_issue_cpu.md`](02_issue_cpu.md) |
-| 교착상태 | `MULTI_THREAD_ENABLE=true`(+512/50) | 9초 시점 `BLOCKED` 로그 후 정지, PID 생존, CPU 0%, 스레드 전부 futex 대기 | `MULTI_THREAD_ENABLE=false`: 정상 동작, `BLOCKED` 0건 | [`03_issue_deadlock.md`](03_issue_deadlock.md) |
-| 보너스: 스케줄링 추론 | `MULTI_THREAD_ENABLE=false` | 등록 순서 A,B,C와 달리 B→C→A로, 끼어들기 없이 순차 실행 | 비선점 Priority로 추론 | [`05_analysis_scheduling.md`](05_analysis_scheduling.md) |
+| 메모리 누수(OOM) | `MEMORY_LIMIT=256` | 힙이 25MB씩 증가해 39초에 `MemoryGuard`가 SIGKILL(137) | `MEMORY_LIMIT=512`+`CPU_MAX_OCCUPY=50`: 종료 없음, 525MB에서 `cleanup` 반복 | [`01_issue_oom.md`](01_issue_oom.md) · [Issue #1](https://github.com/segretoo/codyssey-b4-2/issues/1) |
+| CPU 과점유 | `MEMORY_LIMIT=512`, `CPU_MAX_OCCUPY=100` | 앱 부하 지표가 50%를 넘는 첫 샘플(55.29%)에서 SIGTERM(143), 41초 | `CPU_MAX_OCCUPY=50`: 120초 이상 생존, `Cooldown` 반복 | [`02_issue_cpu.md`](02_issue_cpu.md) · [Issue #2](https://github.com/segretoo/codyssey-b4-2/issues/2) |
+| 교착상태 | `MULTI_THREAD_ENABLE=true`(+512/50) | 9초 시점 `BLOCKED` 로그 후 정지, PID 생존, CPU 0%, 스레드 전부 futex 대기 | `MULTI_THREAD_ENABLE=false`: 정상 동작, `BLOCKED` 0건 | [`03_issue_deadlock.md`](03_issue_deadlock.md) · [Issue #3](https://github.com/segretoo/codyssey-b4-2/issues/3) |
+| 보너스: 스케줄링 추론 | `MULTI_THREAD_ENABLE=false` | 등록 순서 A,B,C와 달리 B→C→A로, 끼어들기 없이 순차 실행 | 비선점 Priority로 추론 | [`05_analysis_scheduling.md`](05_analysis_scheduling.md) · [Issue #4](https://github.com/segretoo/codyssey-b4-2/issues/4) |
 | 4-1 연결 점검 | - | 4-1 `monitor.sh`가 어디까지 쓰였고 무엇을 보강했는지 | `tools/monitor_b42.sh`로 보강 | [`04_B4-1_B4-2_연관성_점검.md`](04_B4-1_B4-2_연관성_점검.md) |
 
 ![앱 부하 지표와 OS 프로세스 CPU 비교](evidence/charts/02_cpu_load_vs_os.png)
