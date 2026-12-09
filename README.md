@@ -78,6 +78,7 @@ codyssey-b4-2/
 ├── 03_issue_deadlock.md       # 이슈 리포트: Deadlock
 ├── 04_B4-1_B4-2_연관성_점검.md  # 4-1 monitor.sh 연결·보강 정리
 ├── 05_analysis_scheduling.md  # 보너스: 스케줄링 추론
+├── 06_평가항목_대응표.md        # 체크리스트 항목별로 어디를 보면 되는지
 ├── tools/
 │   ├── monitor_b42.sh         # 4-1 monitor.sh + 프로세스 트리 RSS/PCPU/THREADS
 │   ├── run_case.sh            # 케이스 1건 실행 + 관제 + 스냅샷 수집
@@ -89,6 +90,7 @@ codyssey-b4-2/
     └── screenshots/           # VM 터미널 캡처
 ```
 
+- `evidence/README.md`: 증거 폴더의 파일·실행 이름·캡처가 각각 무엇인지 정리했습니다.
 - `monitor_b42.sh`: 4-1 `monitor.sh`를 수정하지 않고 복사해 항목만 덧붙인 파일입니다. 4-1 원본은 그대로 둡니다.
 - `evidence/runs/<label>/`: `app.stdout`(앱 출력), `monitor.log`(관제), `snapshots.txt`(`top`/`ps -L` 반복 캡처), `meta.txt`(시작·종료·종료코드)가 한 세트입니다.
 - `evidence/runs_sandbox/`: 리포트에서 "샌드박스"라고 표시한 값만 여기서 인용합니다.
