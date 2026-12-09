@@ -24,13 +24,14 @@
 
 ## 주요 기능
 
-| 장애 | 재현 설정 | 증상 | 조치 후 | 리포트 |
-|---|---|---|---|---|
-| 메모리 누수(OOM) | `MEMORY_LIMIT=256` | 힙이 25MB씩 증가해 39초에 `MemoryGuard`가 SIGKILL(137) | `MEMORY_LIMIT=512`+`CPU_MAX_OCCUPY=50`: 종료 없음, 525MB에서 `cleanup` 반복 | [`01_issue_oom.md`](01_issue_oom.md) · [Issue #1](https://github.com/segretoo/codyssey-b4-2/issues/1) |
-| CPU 과점유 | `MEMORY_LIMIT=512`, `CPU_MAX_OCCUPY=100` | 앱 부하 지표가 50%를 넘는 첫 샘플(55.29%)에서 SIGTERM(143), 41초 | `CPU_MAX_OCCUPY=50`: 120초 이상 생존, `Cooldown` 반복 | [`02_issue_cpu.md`](02_issue_cpu.md) · [Issue #2](https://github.com/segretoo/codyssey-b4-2/issues/2) |
-| 교착상태 | `MULTI_THREAD_ENABLE=true`(+512/50) | 9초 시점 `BLOCKED` 로그 후 정지, PID 생존, CPU 0%, 스레드 전부 futex 대기 | `MULTI_THREAD_ENABLE=false`: 정상 동작, `BLOCKED` 0건 | [`03_issue_deadlock.md`](03_issue_deadlock.md) · [Issue #3](https://github.com/segretoo/codyssey-b4-2/issues/3) |
-| 보너스: 스케줄링 추론 | `MULTI_THREAD_ENABLE=false` | 등록 순서 A,B,C와 달리 B→C→A로, 끼어들기 없이 순차 실행 | 비선점 Priority로 추론 | [`05_analysis_scheduling.md`](05_analysis_scheduling.md) · [Issue #4](https://github.com/segretoo/codyssey-b4-2/issues/4) |
-| 4-1 연결 점검 | - | 4-1 `monitor.sh`가 어디까지 쓰였고 무엇을 보강했는지 | `tools/monitor_b42.sh`로 보강 | [`04_B4-1_B4-2_연관성_점검.md`](04_B4-1_B4-2_연관성_점검.md) |
+| 장애 | 증상 (재현 설정) | 조치 후 | 리포트 |
+|---|---|---|---|
+| 메모리 누수 (OOM) | 한도 256MB에서 힙이 25MB씩 늘어 **39초**에 SIGKILL(137) | 한도 512MB + CPU 50: 종료 없음, 525MB에서 정리(cleanup) 반복 | [Issue #1](https://github.com/segretoo/codyssey-b4-2/issues/1) |
+| CPU 과점유 | CPU 100 설정에서 앱 부하가 50%를 넘는 첫 샘플(55.29%)에 SIGTERM(143), **41초** | CPU 50: 120초 이상 생존, 쿨다운 반복 | [Issue #2](https://github.com/segretoo/codyssey-b4-2/issues/2) |
+| 교착상태 | 멀티스레드 ON(+512/50)에서 9초 시점 `BLOCKED` 후 정지, PID 생존, CPU 0%, 스레드 전부 futex 대기 | 멀티스레드 OFF: 정상 동작, `BLOCKED` 0건 | [Issue #3](https://github.com/segretoo/codyssey-b4-2/issues/3) |
+| 보너스: 스케줄링 | 등록 순서 A,B,C와 달리 B→C→A로, 끼어들기 없이 순차 실행 | 비선점 Priority로 추론 | [Issue #4](https://github.com/segretoo/codyssey-b4-2/issues/4) |
+
+리포트 원문은 각각 [`01_issue_oom.md`](01_issue_oom.md), [`02_issue_cpu.md`](02_issue_cpu.md), [`03_issue_deadlock.md`](03_issue_deadlock.md), [`05_analysis_scheduling.md`](05_analysis_scheduling.md)이고, 4-1 `monitor.sh`를 어디까지 쓰고 무엇을 보강했는지는 [`04_B4-1_B4-2_연관성_점검.md`](04_B4-1_B4-2_연관성_점검.md)에 정리했습니다.
 
 ![앱 부하 지표와 OS 프로세스 CPU 비교](evidence/charts/02_cpu_load_vs_os.png)
 
@@ -46,9 +47,9 @@
 |---|---|---|
 | OS / 커널 | Ubuntu 22.04.5 LTS / 5.15.0-202-generic | Ubuntu 24.04.5 LTS / 6.18.44 |
 | 메모리 | 약 2GB (VirtualBox) | 8GB |
-| 사용 범위 | 3개 리포트의 모든 Before/After 핵심 수치 | 추가 조합(`mem_257`, `cpu_70`, `cpu_30`, `dl_512_100_t`, `dl_256_100_t`, `oom_512`, `oom_128_rerun`)과 비교 |
+| 사용 범위 | 3개 리포트의 Before/After 핵심 수치 | 추가 조합 및 비교용 |
 
-같은 설정에서 **종료 지점(힙 150MB/275MB, 부하 50% 초과)은 두 환경이 같았고 도달 시간만 달랐습니다**(예: 256MB 한도 33초 → 39초).
+샌드박스에서만 추가로 돌린 조합은 `mem_257`, `cpu_70`, `cpu_30`, `dl_512_100_t`, `dl_256_100_t`, `oom_512`, `oom_128_rerun`입니다. 같은 설정에서 **종료 지점(힙 150MB/275MB, 부하 50% 초과)은 두 환경이 같았고 도달 시간만 달랐습니다**(예: 256MB 한도 33초 → 39초).
 
 ## 배포 & 실행 방법
 
