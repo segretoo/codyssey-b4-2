@@ -18,11 +18,12 @@
 | `02_issue_cpu.md` | [Bug] CPU 과점유 - CPU_MAX_OCCUPY 100/70 → 부하 50% 초과 시 SIGTERM(143), 50/30 → 120초 생존 |
 | `03_issue_deadlock.md` | [Bug] Deadlock - MULTI_THREAD_ENABLE=true → 로그 정지·PID 생존·futex 대기, false → 정상 |
 | `04_B4-1_B4-2_연관성_점검.md` | 4-1 `monitor.sh`가 4-2에서 어디까지 쓰였고 무엇을 보강했는지 |
+| `05_analysis_scheduling.md` | [Analysis] **보너스 과제** - `Scheduler` 로그 패턴으로 스케줄링 알고리즘 추론 (끼어들기 없이 B→C→A 순서, 비선점 Priority로 추론) |
 | `tools/monitor_b42.sh` | 4-1 `monitor.sh` + 프로세스 트리 합산 RSS/PCPU/THREADS 추가 (원본은 수정하지 않음) |
 | `tools/run_case.sh` | 케이스 1건 실행 + 관제 + 스냅샷 수집기 |
 | `evidence/runs/*` | **VM 실측** 실행별 원본 (`app.stdout`, `monitor.log`, `snapshots.txt`, `meta.txt` 등) |
 | `evidence/runs_sandbox/*` | 샌드박스(Ubuntu 24.04) 보조 실행 원본. 리포트에서 "샌드박스"로 표시한 값만 여기서 인용 |
-| `evidence/charts/*.png` | 리포트에 쓴 그래프 3개 (VM 데이터 기준) |
+| `evidence/charts/*.png` | 리포트에 쓴 그래프 4개 (VM 데이터 기준) |
 | `evidence/screenshots/*.png` | VM 터미널 캡처 (환경, 로그, `top`, `ps`) |
 
 ## 측정 환경
@@ -56,7 +57,7 @@ cd tools
 - 앱은 **부모(부트로더)와 자식(실제 작업)** 2개 프로세스입니다. 첫 번째 PID만 보면 RSS가 약 1~2MB로 고정되어 보입니다.
 - 설정에 따라 장애가 드러나는 순서가 있습니다: 메모리 → CPU → 교착. 한 장애를 해소하면 다음이 나타납니다.
 - **CPU 과점유는 OS 지표로 급상승이 보이지 않았습니다.** 앱 로그 `Current Load`가 5%→55%로 오르는 동안 `top`의 프로세스 `%CPU`는 0.7~1.0%, `monitor.sh`의 `PCPU`는 최대 3.3%였습니다 (`02_issue_cpu.md` 2-3).
-- `MULTI_THREAD_ENABLE=false`에서도 `Scheduler`의 작업(Thread-B → C → A)이 순차로 실행됐습니다(`dl_after/app.stdout`).
+- `MULTI_THREAD_ENABLE=false`에서 `Scheduler`의 작업은 등록 순서(A, B, C)와 다르게 B → C → A로, 끼어들기 없이 순차 실행됐습니다. 미션의 보너스 예시(라운드 로빈 패턴)와 달리 끼어들기가 관측되지 않아 `05_analysis_scheduling.md`에서 비선점 Priority로 추론했습니다.
 
 ## 한계
 
