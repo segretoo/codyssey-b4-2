@@ -1,0 +1,2578 @@
+### 2026-12-09 14:56:28
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [FAIL] not LISTEN
+Checking firewall... [OK]
+[ERROR] Health check failed. Abort.
+(exit=1)
+### 2026-12-09 14:56:29
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 18.1%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 18.6MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (18.1% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 2.1%
+Maximum : 2.1% at 2026-12-09 14:56:31
+Minimum : 2.1% at 2026-12-09 14:56:31
+[Memory]
+Average : 18.1%
+Maximum : 18.1% at 2026-12-09 14:56:31
+Minimum : 18.1% at 2026-12-09 14:56:31
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:31
+Minimum : 65.0% at 2026-12-09 14:56:31
+[Samples]
+Data Points: 1 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:56:31
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 5.6%
+MEM Usage : 19.4%
+DISK Used : 65%
+PROC CPU  : 10.0% (core 1개 = 100%)
+PROC RSS  : 43.6MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (19.4% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 3.8%
+Maximum : 5.6% at 2026-12-09 14:56:33
+Minimum : 2.1% at 2026-12-09 14:56:31
+[Memory]
+Average : 18.8%
+Maximum : 19.4% at 2026-12-09 14:56:33
+Minimum : 18.1% at 2026-12-09 14:56:31
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:31
+Minimum : 65.0% at 2026-12-09 14:56:31
+[Samples]
+Data Points: 2 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:56:33
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 19.4%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 43.6MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (19.4% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 3.3%
+Maximum : 5.6% at 2026-12-09 14:56:33
+Minimum : 2.1% at 2026-12-09 14:56:31
+[Memory]
+Average : 19.0%
+Maximum : 19.4% at 2026-12-09 14:56:33
+Minimum : 18.1% at 2026-12-09 14:56:31
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:31
+Minimum : 65.0% at 2026-12-09 14:56:31
+[Samples]
+Data Points: 3 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:56:35
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.1%
+MEM Usage : 20.7%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 68.6MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (20.7% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 3.2%
+Maximum : 5.6% at 2026-12-09 14:56:33
+Minimum : 2.1% at 2026-12-09 14:56:31
+[Memory]
+Average : 19.4%
+Maximum : 20.7% at 2026-12-09 14:56:37
+Minimum : 18.1% at 2026-12-09 14:56:31
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:31
+Minimum : 65.0% at 2026-12-09 14:56:31
+[Samples]
+Data Points: 4 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:56:37
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 6.7%
+MEM Usage : 22.0%
+DISK Used : 65%
+PROC CPU  : 10.0% (core 1개 = 100%)
+PROC RSS  : 93.6MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (22.0% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 3.9%
+Maximum : 6.7% at 2026-12-09 14:56:39
+Minimum : 2.1% at 2026-12-09 14:56:31
+[Memory]
+Average : 19.9%
+Maximum : 22.0% at 2026-12-09 14:56:39
+Minimum : 18.1% at 2026-12-09 14:56:31
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:31
+Minimum : 65.0% at 2026-12-09 14:56:31
+[Samples]
+Data Points: 5 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:56:39
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 22.0%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 93.6MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (22.0% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 3.6%
+Maximum : 6.7% at 2026-12-09 14:56:39
+Minimum : 2.1% at 2026-12-09 14:56:31
+[Memory]
+Average : 20.3%
+Maximum : 22.0% at 2026-12-09 14:56:39
+Minimum : 18.1% at 2026-12-09 14:56:31
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:31
+Minimum : 65.0% at 2026-12-09 14:56:31
+[Samples]
+Data Points: 6 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:56:41
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 23.3%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 118.6MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (23.3% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 3.4%
+Maximum : 6.7% at 2026-12-09 14:56:39
+Minimum : 2.1% at 2026-12-09 14:56:31
+[Memory]
+Average : 20.7%
+Maximum : 23.3% at 2026-12-09 14:56:43
+Minimum : 18.1% at 2026-12-09 14:56:31
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:31
+Minimum : 65.0% at 2026-12-09 14:56:31
+[Samples]
+Data Points: 7 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:56:43
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 6.6%
+MEM Usage : 24.5%
+DISK Used : 65%
+PROC CPU  : 8.8% (core 1개 = 100%)
+PROC RSS  : 143.7MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (24.5% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 3.8%
+Maximum : 6.7% at 2026-12-09 14:56:39
+Minimum : 2.1% at 2026-12-09 14:56:31
+[Memory]
+Average : 21.2%
+Maximum : 24.5% at 2026-12-09 14:56:45
+Minimum : 18.1% at 2026-12-09 14:56:31
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:31
+Minimum : 65.0% at 2026-12-09 14:56:31
+[Samples]
+Data Points: 8 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:56:45
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 24.5%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 143.7MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (24.5% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 3.6%
+Maximum : 6.7% at 2026-12-09 14:56:39
+Minimum : 2.1% at 2026-12-09 14:56:31
+[Memory]
+Average : 21.5%
+Maximum : 24.5% at 2026-12-09 14:56:45
+Minimum : 18.1% at 2026-12-09 14:56:31
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:31
+Minimum : 65.0% at 2026-12-09 14:56:31
+[Samples]
+Data Points: 9 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:56:48
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 25.8%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 168.7MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (25.8% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 3.5%
+Maximum : 6.7% at 2026-12-09 14:56:39
+Minimum : 2.1% at 2026-12-09 14:56:31
+[Memory]
+Average : 22.0%
+Maximum : 25.8% at 2026-12-09 14:56:49
+Minimum : 18.1% at 2026-12-09 14:56:31
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:31
+Minimum : 65.0% at 2026-12-09 14:56:31
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:56:50
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 7.1%
+MEM Usage : 27.1%
+DISK Used : 65%
+PROC CPU  : 18.8% (core 1개 = 100%)
+PROC RSS  : 193.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (27.1% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.0%
+Maximum : 7.1% at 2026-12-09 14:56:51
+Minimum : 2.1% at 2026-12-09 14:56:35
+[Memory]
+Average : 22.9%
+Maximum : 27.1% at 2026-12-09 14:56:51
+Minimum : 19.4% at 2026-12-09 14:56:33
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:33
+Minimum : 65.0% at 2026-12-09 14:56:33
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:56:52
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.2%
+MEM Usage : 27.1%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 193.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (27.1% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 3.7%
+Maximum : 7.1% at 2026-12-09 14:56:51
+Minimum : 2.1% at 2026-12-09 14:56:35
+[Memory]
+Average : 23.6%
+Maximum : 27.1% at 2026-12-09 14:56:51
+Minimum : 19.4% at 2026-12-09 14:56:35
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:35
+Minimum : 65.0% at 2026-12-09 14:56:35
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:56:54
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 28.3%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 218.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (28.3% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 3.7%
+Maximum : 7.1% at 2026-12-09 14:56:51
+Minimum : 2.1% at 2026-12-09 14:56:41
+[Memory]
+Average : 24.5%
+Maximum : 28.3% at 2026-12-09 14:56:55
+Minimum : 20.7% at 2026-12-09 14:56:37
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:37
+Minimum : 65.0% at 2026-12-09 14:56:37
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:56:56
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 10.7%
+MEM Usage : 29.6%
+DISK Used : 65%
+PROC CPU  : 23.8% (core 1개 = 100%)
+PROC RSS  : 243.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (29.6% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.5%
+Maximum : 10.7% at 2026-12-09 14:56:57
+Minimum : 2.1% at 2026-12-09 14:56:41
+[Memory]
+Average : 25.4%
+Maximum : 29.6% at 2026-12-09 14:56:57
+Minimum : 22.0% at 2026-12-09 14:56:39
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:39
+Minimum : 65.0% at 2026-12-09 14:56:39
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:56:58
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 29.6%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 243.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (29.6% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.0%
+Maximum : 10.7% at 2026-12-09 14:56:57
+Minimum : 2.1% at 2026-12-09 14:56:41
+[Memory]
+Average : 26.2%
+Maximum : 29.6% at 2026-12-09 14:56:57
+Minimum : 22.0% at 2026-12-09 14:56:41
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:41
+Minimum : 65.0% at 2026-12-09 14:56:41
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:00
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 10.9%
+MEM Usage : 30.9%
+DISK Used : 65%
+PROC CPU  : 13.0% (core 1개 = 100%)
+PROC RSS  : 268.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (30.9% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.9%
+Maximum : 10.9% at 2026-12-09 14:57:01
+Minimum : 2.1% at 2026-12-09 14:56:43
+[Memory]
+Average : 27.1%
+Maximum : 30.9% at 2026-12-09 14:57:01
+Minimum : 23.3% at 2026-12-09 14:56:43
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:43
+Minimum : 65.0% at 2026-12-09 14:56:43
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:02
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 31.2%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 272.6MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (31.2% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.9%
+Maximum : 10.9% at 2026-12-09 14:57:01
+Minimum : 2.1% at 2026-12-09 14:56:47
+[Memory]
+Average : 27.9%
+Maximum : 31.2% at 2026-12-09 14:57:03
+Minimum : 24.5% at 2026-12-09 14:56:45
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:45
+Minimum : 65.0% at 2026-12-09 14:56:45
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:04
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.1%
+MEM Usage : 32.2%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 293.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (32.2% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.6%
+Maximum : 10.9% at 2026-12-09 14:57:01
+Minimum : 2.1% at 2026-12-09 14:56:47
+[Memory]
+Average : 28.6%
+Maximum : 32.2% at 2026-12-09 14:57:05
+Minimum : 24.5% at 2026-12-09 14:56:47
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:47
+Minimum : 65.0% at 2026-12-09 14:56:47
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:06
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 35.3%
+MEM Usage : 33.4%
+DISK Used : 65%
+PROC CPU  : 75.0% (core 1개 = 100%)
+PROC RSS  : 318.4MB (processes: 2, threads: 4)
+
+[WARNING] CPU threshold exceeded (35.3% > 20%)
+[WARNING] MEM threshold exceeded (33.4% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 7.9%
+Maximum : 35.3% at 2026-12-09 14:57:07
+Minimum : 2.1% at 2026-12-09 14:56:49
+[Memory]
+Average : 29.5%
+Maximum : 33.4% at 2026-12-09 14:57:07
+Minimum : 25.8% at 2026-12-09 14:56:49
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:49
+Minimum : 65.0% at 2026-12-09 14:56:49
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:08
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 1.1%
+MEM Usage : 33.5%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 318.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (33.5% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 7.8%
+Maximum : 35.3% at 2026-12-09 14:57:07
+Minimum : 1.1% at 2026-12-09 14:57:09
+[Memory]
+Average : 30.3%
+Maximum : 33.5% at 2026-12-09 14:57:09
+Minimum : 27.1% at 2026-12-09 14:56:51
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:51
+Minimum : 65.0% at 2026-12-09 14:56:51
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:10
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 32.9%
+MEM Usage : 34.7%
+DISK Used : 65%
+PROC CPU  : 67.1% (core 1개 = 100%)
+PROC RSS  : 343.5MB (processes: 2, threads: 4)
+
+[WARNING] CPU threshold exceeded (32.9% > 20%)
+[WARNING] MEM threshold exceeded (34.7% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 10.3%
+Maximum : 35.3% at 2026-12-09 14:57:07
+Minimum : 1.1% at 2026-12-09 14:57:09
+[Memory]
+Average : 31.0%
+Maximum : 34.7% at 2026-12-09 14:57:11
+Minimum : 27.1% at 2026-12-09 14:56:53
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:53
+Minimum : 65.0% at 2026-12-09 14:56:53
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:12
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 34.7%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 343.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (34.7% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 10.2%
+Maximum : 35.3% at 2026-12-09 14:57:07
+Minimum : 1.1% at 2026-12-09 14:57:09
+[Memory]
+Average : 31.8%
+Maximum : 34.7% at 2026-12-09 14:57:11
+Minimum : 28.3% at 2026-12-09 14:56:55
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:55
+Minimum : 65.0% at 2026-12-09 14:56:55
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:14
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.1%
+MEM Usage : 36.0%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 368.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (36.0% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 10.3%
+Maximum : 35.3% at 2026-12-09 14:57:07
+Minimum : 1.1% at 2026-12-09 14:57:09
+[Memory]
+Average : 32.6%
+Maximum : 36.0% at 2026-12-09 14:57:16
+Minimum : 29.6% at 2026-12-09 14:56:57
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:57
+Minimum : 65.0% at 2026-12-09 14:56:57
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:16
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 4.4%
+MEM Usage : 36.3%
+DISK Used : 65%
+PROC CPU  : 7.7% (core 1개 = 100%)
+PROC RSS  : 373.1MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (36.3% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 9.7%
+Maximum : 35.3% at 2026-12-09 14:57:07
+Minimum : 1.1% at 2026-12-09 14:57:09
+[Memory]
+Average : 33.2%
+Maximum : 36.3% at 2026-12-09 14:57:18
+Minimum : 29.6% at 2026-12-09 14:56:59
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:56:59
+Minimum : 65.0% at 2026-12-09 14:56:59
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:19
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 37.3%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 393.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (37.3% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 9.7%
+Maximum : 35.3% at 2026-12-09 14:57:07
+Minimum : 1.1% at 2026-12-09 14:57:09
+[Memory]
+Average : 34.0%
+Maximum : 37.3% at 2026-12-09 14:57:20
+Minimum : 30.9% at 2026-12-09 14:57:01
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:01
+Minimum : 65.0% at 2026-12-09 14:57:01
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:21
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 32.4%
+MEM Usage : 38.5%
+DISK Used : 65%
+PROC CPU  : 76.5% (core 1개 = 100%)
+PROC RSS  : 415.9MB (processes: 2, threads: 4)
+
+[WARNING] CPU threshold exceeded (32.4% > 20%)
+[WARNING] MEM threshold exceeded (38.5% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 11.9%
+Maximum : 35.3% at 2026-12-09 14:57:07
+Minimum : 1.1% at 2026-12-09 14:57:09
+[Memory]
+Average : 34.8%
+Maximum : 38.5% at 2026-12-09 14:57:22
+Minimum : 31.2% at 2026-12-09 14:57:03
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:03
+Minimum : 65.0% at 2026-12-09 14:57:03
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:23
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 38.6%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 418.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (38.6% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 11.9%
+Maximum : 35.3% at 2026-12-09 14:57:07
+Minimum : 1.1% at 2026-12-09 14:57:09
+[Memory]
+Average : 35.5%
+Maximum : 38.6% at 2026-12-09 14:57:24
+Minimum : 32.2% at 2026-12-09 14:57:05
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:05
+Minimum : 65.0% at 2026-12-09 14:57:05
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:25
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 40.0%
+MEM Usage : 39.8%
+DISK Used : 65%
+PROC CPU  : 89.2% (core 1개 = 100%)
+PROC RSS  : 443.5MB (processes: 2, threads: 4)
+
+[WARNING] CPU threshold exceeded (40.0% > 20%)
+[WARNING] MEM threshold exceeded (39.8% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 15.5%
+Maximum : 40.0% at 2026-12-09 14:57:26
+Minimum : 1.1% at 2026-12-09 14:57:09
+[Memory]
+Average : 36.3%
+Maximum : 39.8% at 2026-12-09 14:57:26
+Minimum : 33.4% at 2026-12-09 14:57:07
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:07
+Minimum : 65.0% at 2026-12-09 14:57:07
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:27
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.1%
+MEM Usage : 39.8%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 443.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (39.8% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 12.3%
+Maximum : 40.0% at 2026-12-09 14:57:26
+Minimum : 1.1% at 2026-12-09 14:57:09
+[Memory]
+Average : 36.9%
+Maximum : 39.8% at 2026-12-09 14:57:26
+Minimum : 33.5% at 2026-12-09 14:57:09
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:09
+Minimum : 65.0% at 2026-12-09 14:57:09
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:29
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 11.6%
+MEM Usage : 41.1%
+DISK Used : 65%
+PROC CPU  : 20.9% (core 1개 = 100%)
+PROC RSS  : 468.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (41.1% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 13.4%
+Maximum : 40.0% at 2026-12-09 14:57:26
+Minimum : 2.1% at 2026-12-09 14:57:13
+[Memory]
+Average : 37.7%
+Maximum : 41.1% at 2026-12-09 14:57:30
+Minimum : 34.7% at 2026-12-09 14:57:11
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:11
+Minimum : 65.0% at 2026-12-09 14:57:11
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:31
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 41.1%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 468.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (41.1% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 10.3%
+Maximum : 40.0% at 2026-12-09 14:57:26
+Minimum : 2.1% at 2026-12-09 14:57:13
+[Memory]
+Average : 38.3%
+Maximum : 41.1% at 2026-12-09 14:57:30
+Minimum : 34.7% at 2026-12-09 14:57:13
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:13
+Minimum : 65.0% at 2026-12-09 14:57:13
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:33
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 42.4%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 493.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (42.4% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 10.3%
+Maximum : 40.0% at 2026-12-09 14:57:26
+Minimum : 2.1% at 2026-12-09 14:57:20
+[Memory]
+Average : 39.1%
+Maximum : 42.4% at 2026-12-09 14:57:34
+Minimum : 36.0% at 2026-12-09 14:57:16
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:16
+Minimum : 65.0% at 2026-12-09 14:57:16
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:35
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 15.9%
+MEM Usage : 43.0%
+DISK Used : 65%
+PROC CPU  : 31.7% (core 1개 = 100%)
+PROC RSS  : 505.6MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (43.0% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 11.6%
+Maximum : 40.0% at 2026-12-09 14:57:26
+Minimum : 2.1% at 2026-12-09 14:57:20
+[Memory]
+Average : 39.8%
+Maximum : 43.0% at 2026-12-09 14:57:37
+Minimum : 36.3% at 2026-12-09 14:57:18
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:18
+Minimum : 65.0% at 2026-12-09 14:57:18
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:38
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.1%
+MEM Usage : 43.7%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 518.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (43.7% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 11.4%
+Maximum : 40.0% at 2026-12-09 14:57:26
+Minimum : 2.1% at 2026-12-09 14:57:20
+[Memory]
+Average : 40.5%
+Maximum : 43.7% at 2026-12-09 14:57:39
+Minimum : 37.3% at 2026-12-09 14:57:20
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:20
+Minimum : 65.0% at 2026-12-09 14:57:20
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:40
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 37.3%
+MEM Usage : 20.3%
+DISK Used : 65%
+PROC CPU  : 82.1% (core 1개 = 100%)
+PROC RSS  : 18.6MB (processes: 2, threads: 4)
+
+[WARNING] CPU threshold exceeded (37.3% > 20%)
+[WARNING] MEM threshold exceeded (20.3% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 15.0%
+Maximum : 40.0% at 2026-12-09 14:57:26
+Minimum : 2.1% at 2026-12-09 14:57:24
+[Memory]
+Average : 38.8%
+Maximum : 43.7% at 2026-12-09 14:57:39
+Minimum : 20.3% at 2026-12-09 14:57:41
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:22
+Minimum : 65.0% at 2026-12-09 14:57:22
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:42
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 20.3%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 18.6MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (20.3% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 11.9%
+Maximum : 40.0% at 2026-12-09 14:57:26
+Minimum : 2.1% at 2026-12-09 14:57:24
+[Memory]
+Average : 37.0%
+Maximum : 43.7% at 2026-12-09 14:57:39
+Minimum : 20.3% at 2026-12-09 14:57:41
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:24
+Minimum : 65.0% at 2026-12-09 14:57:24
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:44
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.1%
+MEM Usage : 20.3%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 18.6MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (20.3% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 12.0%
+Maximum : 40.0% at 2026-12-09 14:57:26
+Minimum : 2.1% at 2026-12-09 14:57:32
+[Memory]
+Average : 35.2%
+Maximum : 43.7% at 2026-12-09 14:57:39
+Minimum : 20.3% at 2026-12-09 14:57:41
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:26
+Minimum : 65.0% at 2026-12-09 14:57:26
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:46
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.2%
+MEM Usage : 20.3%
+DISK Used : 65%
+PROC CPU  : 3.2% (core 1개 = 100%)
+PROC RSS  : 43.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (20.3% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 8.4%
+Maximum : 37.3% at 2026-12-09 14:57:41
+Minimum : 2.1% at 2026-12-09 14:57:32
+[Memory]
+Average : 33.2%
+Maximum : 43.7% at 2026-12-09 14:57:39
+Minimum : 20.3% at 2026-12-09 14:57:41
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:28
+Minimum : 65.0% at 2026-12-09 14:57:28
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:48
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 4.3%
+MEM Usage : 20.7%
+DISK Used : 65%
+PROC CPU  : 3.2% (core 1개 = 100%)
+PROC RSS  : 68.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (20.7% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 8.5%
+Maximum : 37.3% at 2026-12-09 14:57:41
+Minimum : 2.1% at 2026-12-09 14:57:32
+[Memory]
+Average : 31.3%
+Maximum : 43.7% at 2026-12-09 14:57:39
+Minimum : 20.3% at 2026-12-09 14:57:41
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:30
+Minimum : 65.0% at 2026-12-09 14:57:30
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:50
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.2%
+MEM Usage : 20.7%
+DISK Used : 65%
+PROC CPU  : 3.2% (core 1개 = 100%)
+PROC RSS  : 68.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (20.7% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 7.6%
+Maximum : 37.3% at 2026-12-09 14:57:41
+Minimum : 2.1% at 2026-12-09 14:57:32
+[Memory]
+Average : 29.3%
+Maximum : 43.7% at 2026-12-09 14:57:39
+Minimum : 20.3% at 2026-12-09 14:57:41
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:32
+Minimum : 65.0% at 2026-12-09 14:57:32
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:52
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 4.2%
+MEM Usage : 22.0%
+DISK Used : 65%
+PROC CPU  : 1.0% (core 1개 = 100%)
+PROC RSS  : 93.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (22.0% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 7.8%
+Maximum : 37.3% at 2026-12-09 14:57:41
+Minimum : 2.1% at 2026-12-09 14:57:34
+[Memory]
+Average : 27.4%
+Maximum : 43.7% at 2026-12-09 14:57:39
+Minimum : 20.3% at 2026-12-09 14:57:41
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:34
+Minimum : 65.0% at 2026-12-09 14:57:34
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:54
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.2%
+MEM Usage : 23.2%
+DISK Used : 65%
+PROC CPU  : 4.3% (core 1개 = 100%)
+PROC RSS  : 118.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (23.2% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 8.0%
+Maximum : 37.3% at 2026-12-09 14:57:41
+Minimum : 2.1% at 2026-12-09 14:57:43
+[Memory]
+Average : 25.4%
+Maximum : 43.7% at 2026-12-09 14:57:39
+Minimum : 20.3% at 2026-12-09 14:57:41
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:37
+Minimum : 65.0% at 2026-12-09 14:57:37
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:56
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 5.4%
+MEM Usage : 23.3%
+DISK Used : 65%
+PROC CPU  : 5.4% (core 1개 = 100%)
+PROC RSS  : 118.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (23.3% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 6.9%
+Maximum : 37.3% at 2026-12-09 14:57:41
+Minimum : 2.1% at 2026-12-09 14:57:43
+[Memory]
+Average : 23.5%
+Maximum : 43.7% at 2026-12-09 14:57:39
+Minimum : 20.3% at 2026-12-09 14:57:41
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:39
+Minimum : 65.0% at 2026-12-09 14:57:39
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:57:58
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.2%
+MEM Usage : 24.5%
+DISK Used : 65%
+PROC CPU  : 2.2% (core 1개 = 100%)
+PROC RSS  : 143.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (24.5% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 6.8%
+Maximum : 37.3% at 2026-12-09 14:57:41
+Minimum : 2.1% at 2026-12-09 14:57:43
+[Memory]
+Average : 21.6%
+Maximum : 24.5% at 2026-12-09 14:57:59
+Minimum : 20.3% at 2026-12-09 14:57:41
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:41
+Minimum : 65.0% at 2026-12-09 14:57:41
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:00
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 25.0%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 150.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (25.0% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 3.3%
+Maximum : 5.4% at 2026-12-09 14:57:57
+Minimum : 2.1% at 2026-12-09 14:57:43
+[Memory]
+Average : 22.0%
+Maximum : 25.0% at 2026-12-09 14:58:01
+Minimum : 20.3% at 2026-12-09 14:57:43
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:43
+Minimum : 65.0% at 2026-12-09 14:57:43
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:02
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 7.4%
+MEM Usage : 25.8%
+DISK Used : 65%
+PROC CPU  : 6.4% (core 1개 = 100%)
+PROC RSS  : 168.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (25.8% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 3.8%
+Maximum : 7.4% at 2026-12-09 14:58:03
+Minimum : 2.1% at 2026-12-09 14:58:01
+[Memory]
+Average : 22.6%
+Maximum : 25.8% at 2026-12-09 14:58:03
+Minimum : 20.3% at 2026-12-09 14:57:45
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:45
+Minimum : 65.0% at 2026-12-09 14:57:45
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:04
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 4.4%
+MEM Usage : 27.1%
+DISK Used : 65%
+PROC CPU  : 5.5% (core 1개 = 100%)
+PROC RSS  : 193.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (27.1% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.0%
+Maximum : 7.4% at 2026-12-09 14:58:03
+Minimum : 2.1% at 2026-12-09 14:58:01
+[Memory]
+Average : 23.3%
+Maximum : 27.1% at 2026-12-09 14:58:05
+Minimum : 20.3% at 2026-12-09 14:57:47
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:47
+Minimum : 65.0% at 2026-12-09 14:57:47
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:06
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 4.2%
+MEM Usage : 27.1%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 193.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (27.1% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.1%
+Maximum : 7.4% at 2026-12-09 14:58:03
+Minimum : 2.1% at 2026-12-09 14:58:01
+[Memory]
+Average : 23.9%
+Maximum : 27.1% at 2026-12-09 14:58:05
+Minimum : 20.7% at 2026-12-09 14:57:49
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:49
+Minimum : 65.0% at 2026-12-09 14:57:49
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:08
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.3%
+MEM Usage : 28.3%
+DISK Used : 65%
+PROC CPU  : 3.3% (core 1개 = 100%)
+PROC RSS  : 218.4MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (28.3% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.0%
+Maximum : 7.4% at 2026-12-09 14:58:03
+Minimum : 2.1% at 2026-12-09 14:58:01
+[Memory]
+Average : 24.7%
+Maximum : 28.3% at 2026-12-09 14:58:09
+Minimum : 20.7% at 2026-12-09 14:57:51
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:51
+Minimum : 65.0% at 2026-12-09 14:57:51
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:10
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 5.4%
+MEM Usage : 29.6%
+DISK Used : 65%
+PROC CPU  : 6.5% (core 1개 = 100%)
+PROC RSS  : 243.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (29.6% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.2%
+Maximum : 7.4% at 2026-12-09 14:58:03
+Minimum : 2.1% at 2026-12-09 14:58:01
+[Memory]
+Average : 25.6%
+Maximum : 29.6% at 2026-12-09 14:58:11
+Minimum : 22.0% at 2026-12-09 14:57:53
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:53
+Minimum : 65.0% at 2026-12-09 14:57:53
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:12
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.1%
+MEM Usage : 29.6%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 243.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (29.6% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.1%
+Maximum : 7.4% at 2026-12-09 14:58:03
+Minimum : 2.1% at 2026-12-09 14:58:01
+[Memory]
+Average : 26.4%
+Maximum : 29.6% at 2026-12-09 14:58:11
+Minimum : 23.2% at 2026-12-09 14:57:55
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:55
+Minimum : 65.0% at 2026-12-09 14:57:55
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:14
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.2%
+MEM Usage : 30.9%
+DISK Used : 65%
+PROC CPU  : 4.3% (core 1개 = 100%)
+PROC RSS  : 268.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (30.9% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.1%
+Maximum : 7.4% at 2026-12-09 14:58:03
+Minimum : 2.1% at 2026-12-09 14:58:01
+[Memory]
+Average : 27.1%
+Maximum : 30.9% at 2026-12-09 14:58:15
+Minimum : 23.3% at 2026-12-09 14:57:57
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:57
+Minimum : 65.0% at 2026-12-09 14:57:57
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:16
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 7.7%
+MEM Usage : 32.2%
+DISK Used : 65%
+PROC CPU  : 9.9% (core 1개 = 100%)
+PROC RSS  : 293.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (32.2% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.3%
+Maximum : 7.7% at 2026-12-09 14:58:17
+Minimum : 2.1% at 2026-12-09 14:58:01
+[Memory]
+Average : 28.0%
+Maximum : 32.2% at 2026-12-09 14:58:17
+Minimum : 24.5% at 2026-12-09 14:57:59
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:57:59
+Minimum : 65.0% at 2026-12-09 14:57:59
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:18
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.1%
+MEM Usage : 32.2%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 293.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (32.2% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.4%
+Maximum : 7.7% at 2026-12-09 14:58:17
+Minimum : 2.1% at 2026-12-09 14:58:01
+[Memory]
+Average : 28.8%
+Maximum : 32.2% at 2026-12-09 14:58:17
+Minimum : 25.0% at 2026-12-09 14:58:01
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:01
+Minimum : 65.0% at 2026-12-09 14:58:01
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:20
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.2%
+MEM Usage : 33.4%
+DISK Used : 65%
+PROC CPU  : 1.1% (core 1개 = 100%)
+PROC RSS  : 318.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (33.4% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.5%
+Maximum : 7.7% at 2026-12-09 14:58:17
+Minimum : 3.1% at 2026-12-09 14:58:13
+[Memory]
+Average : 29.6%
+Maximum : 33.4% at 2026-12-09 14:58:21
+Minimum : 25.8% at 2026-12-09 14:58:03
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:03
+Minimum : 65.0% at 2026-12-09 14:58:03
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:22
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 7.7%
+MEM Usage : 34.7%
+DISK Used : 65%
+PROC CPU  : 12.1% (core 1개 = 100%)
+PROC RSS  : 343.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (34.7% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.5%
+Maximum : 7.7% at 2026-12-09 14:58:17
+Minimum : 3.1% at 2026-12-09 14:58:13
+[Memory]
+Average : 30.5%
+Maximum : 34.7% at 2026-12-09 14:58:23
+Minimum : 27.1% at 2026-12-09 14:58:05
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:05
+Minimum : 65.0% at 2026-12-09 14:58:05
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:24
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 4.2%
+MEM Usage : 34.7%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 343.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (34.7% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.5%
+Maximum : 7.7% at 2026-12-09 14:58:17
+Minimum : 3.1% at 2026-12-09 14:58:13
+[Memory]
+Average : 31.3%
+Maximum : 34.7% at 2026-12-09 14:58:23
+Minimum : 27.1% at 2026-12-09 14:58:07
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:07
+Minimum : 65.0% at 2026-12-09 14:58:07
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:26
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 36.0%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 368.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (36.0% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.3%
+Maximum : 7.7% at 2026-12-09 14:58:17
+Minimum : 2.1% at 2026-12-09 14:58:27
+[Memory]
+Average : 32.2%
+Maximum : 36.0% at 2026-12-09 14:58:27
+Minimum : 28.3% at 2026-12-09 14:58:09
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:09
+Minimum : 65.0% at 2026-12-09 14:58:09
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:28
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 10.3%
+MEM Usage : 37.3%
+DISK Used : 65%
+PROC CPU  : 17.2% (core 1개 = 100%)
+PROC RSS  : 393.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (37.3% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 5.0%
+Maximum : 10.3% at 2026-12-09 14:58:29
+Minimum : 2.1% at 2026-12-09 14:58:27
+[Memory]
+Average : 33.1%
+Maximum : 37.3% at 2026-12-09 14:58:29
+Minimum : 29.6% at 2026-12-09 14:58:11
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:11
+Minimum : 65.0% at 2026-12-09 14:58:11
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:30
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 5.3%
+MEM Usage : 37.3%
+DISK Used : 65%
+PROC CPU  : 2.1% (core 1개 = 100%)
+PROC RSS  : 393.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (37.3% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 5.0%
+Maximum : 10.3% at 2026-12-09 14:58:29
+Minimum : 2.1% at 2026-12-09 14:58:27
+[Memory]
+Average : 33.8%
+Maximum : 37.3% at 2026-12-09 14:58:29
+Minimum : 29.6% at 2026-12-09 14:58:13
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:13
+Minimum : 65.0% at 2026-12-09 14:58:13
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:32
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 6.5%
+MEM Usage : 38.5%
+DISK Used : 65%
+PROC CPU  : 7.5% (core 1개 = 100%)
+PROC RSS  : 418.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (38.5% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 5.3%
+Maximum : 10.3% at 2026-12-09 14:58:29
+Minimum : 2.1% at 2026-12-09 14:58:27
+[Memory]
+Average : 34.7%
+Maximum : 38.5% at 2026-12-09 14:58:34
+Minimum : 30.9% at 2026-12-09 14:58:15
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:15
+Minimum : 65.0% at 2026-12-09 14:58:15
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:34
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 1.1%
+MEM Usage : 38.6%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 418.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (38.6% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 5.1%
+Maximum : 10.3% at 2026-12-09 14:58:29
+Minimum : 1.1% at 2026-12-09 14:58:36
+[Memory]
+Average : 35.5%
+Maximum : 38.6% at 2026-12-09 14:58:36
+Minimum : 32.2% at 2026-12-09 14:58:17
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:17
+Minimum : 65.0% at 2026-12-09 14:58:17
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:36
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.2%
+MEM Usage : 39.8%
+DISK Used : 65%
+PROC CPU  : 3.2% (core 1개 = 100%)
+PROC RSS  : 443.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (39.8% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.7%
+Maximum : 10.3% at 2026-12-09 14:58:29
+Minimum : 1.1% at 2026-12-09 14:58:36
+[Memory]
+Average : 36.3%
+Maximum : 39.8% at 2026-12-09 14:58:38
+Minimum : 32.2% at 2026-12-09 14:58:19
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:19
+Minimum : 65.0% at 2026-12-09 14:58:19
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:38
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 9.6%
+MEM Usage : 41.1%
+DISK Used : 65%
+PROC CPU  : 21.7% (core 1개 = 100%)
+PROC RSS  : 468.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (41.1% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 5.3%
+Maximum : 10.3% at 2026-12-09 14:58:29
+Minimum : 1.1% at 2026-12-09 14:58:36
+[Memory]
+Average : 37.1%
+Maximum : 41.1% at 2026-12-09 14:58:40
+Minimum : 33.4% at 2026-12-09 14:58:21
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:21
+Minimum : 65.0% at 2026-12-09 14:58:21
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:40
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 4.1%
+MEM Usage : 41.1%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 468.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (41.1% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 5.4%
+Maximum : 10.3% at 2026-12-09 14:58:29
+Minimum : 1.1% at 2026-12-09 14:58:36
+[Memory]
+Average : 37.9%
+Maximum : 41.1% at 2026-12-09 14:58:40
+Minimum : 34.7% at 2026-12-09 14:58:23
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:23
+Minimum : 65.0% at 2026-12-09 14:58:23
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:42
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.2%
+MEM Usage : 42.4%
+DISK Used : 65%
+PROC CPU  : 4.3% (core 1개 = 100%)
+PROC RSS  : 493.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (42.4% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 5.0%
+Maximum : 10.3% at 2026-12-09 14:58:29
+Minimum : 1.1% at 2026-12-09 14:58:36
+[Memory]
+Average : 38.7%
+Maximum : 42.4% at 2026-12-09 14:58:44
+Minimum : 34.7% at 2026-12-09 14:58:25
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:25
+Minimum : 65.0% at 2026-12-09 14:58:25
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:44
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 11.6%
+MEM Usage : 43.7%
+DISK Used : 65%
+PROC CPU  : 22.1% (core 1개 = 100%)
+PROC RSS  : 518.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (43.7% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 5.7%
+Maximum : 11.6% at 2026-12-09 14:58:46
+Minimum : 1.1% at 2026-12-09 14:58:36
+[Memory]
+Average : 39.6%
+Maximum : 43.7% at 2026-12-09 14:58:46
+Minimum : 36.0% at 2026-12-09 14:58:27
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:27
+Minimum : 65.0% at 2026-12-09 14:58:27
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:46
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 4.2%
+MEM Usage : 43.7%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 518.5MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (43.7% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 5.9%
+Maximum : 11.6% at 2026-12-09 14:58:46
+Minimum : 1.1% at 2026-12-09 14:58:36
+[Memory]
+Average : 40.3%
+Maximum : 43.7% at 2026-12-09 14:58:46
+Minimum : 37.3% at 2026-12-09 14:58:29
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:29
+Minimum : 65.0% at 2026-12-09 14:58:29
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:49
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.3%
+MEM Usage : 22.6%
+DISK Used : 65%
+PROC CPU  : 7.7% (core 1개 = 100%)
+PROC RSS  : 68.6MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (22.6% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 5.2%
+Maximum : 11.6% at 2026-12-09 14:58:46
+Minimum : 1.1% at 2026-12-09 14:58:36
+[Memory]
+Average : 38.9%
+Maximum : 43.7% at 2026-12-09 14:58:46
+Minimum : 22.6% at 2026-12-09 14:58:50
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:31
+Minimum : 65.0% at 2026-12-09 14:58:31
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:51
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.1%
+MEM Usage : 22.6%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 68.6MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (22.6% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 5.0%
+Maximum : 11.6% at 2026-12-09 14:58:46
+Minimum : 1.1% at 2026-12-09 14:58:36
+[Memory]
+Average : 37.4%
+Maximum : 43.7% at 2026-12-09 14:58:46
+Minimum : 22.6% at 2026-12-09 14:58:50
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:34
+Minimum : 65.0% at 2026-12-09 14:58:34
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:53
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 4.3%
+MEM Usage : 22.6%
+DISK Used : 65%
+PROC CPU  : 7.5% (core 1개 = 100%)
+PROC RSS  : 68.6MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (22.6% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.8%
+Maximum : 11.6% at 2026-12-09 14:58:46
+Minimum : 1.1% at 2026-12-09 14:58:36
+[Memory]
+Average : 35.8%
+Maximum : 43.7% at 2026-12-09 14:58:46
+Minimum : 22.6% at 2026-12-09 14:58:50
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:36
+Minimum : 65.0% at 2026-12-09 14:58:36
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:55
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 22.6%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 68.6MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (22.6% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.9%
+Maximum : 11.6% at 2026-12-09 14:58:46
+Minimum : 2.1% at 2026-12-09 14:58:56
+[Memory]
+Average : 34.2%
+Maximum : 43.7% at 2026-12-09 14:58:46
+Minimum : 22.6% at 2026-12-09 14:58:50
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:38
+Minimum : 65.0% at 2026-12-09 14:58:38
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 14:58:57
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 62864)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.2%
+MEM Usage : 22.6%
+DISK Used : 65%
+PROC CPU  : 3.2% (core 1개 = 100%)
+PROC RSS  : 68.6MB (processes: 2, threads: 4)
+
+[WARNING] MEM threshold exceeded (22.6% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 4.9%
+Maximum : 11.6% at 2026-12-09 14:58:46
+Minimum : 2.1% at 2026-12-09 14:58:56
+[Memory]
+Average : 32.5%
+Maximum : 43.7% at 2026-12-09 14:58:46
+Minimum : 22.6% at 2026-12-09 14:58:50
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 14:58:40
+Minimum : 65.0% at 2026-12-09 14:58:40
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+2026-12-09 14:59:00 [post] monitor 재실행(종료 후 헬스체크):
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [FAIL] not running
+Checking port 15034... [FAIL] not LISTEN
+Checking firewall... [OK]
+[ERROR] Health check failed. Abort.
+(exit=1)

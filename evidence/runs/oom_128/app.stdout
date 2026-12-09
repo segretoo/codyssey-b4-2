@@ -1,6 +1,6 @@
 >>> Starting Agent Boot Sequence...
 [1/6] Checking User Account               [OK]
-   ... Running as service user 'agent-admin' (uid=30033)
+   ... Running as service user 'agent-admin' (uid=1001)
 [2/6] Verifying Environment Variables     [OK]
    ... All required Envs correct
 [3/6] Checking Required Files             [OK]
@@ -14,8 +14,8 @@
 ------------------------------------------------------------
 All Boot Checks Passed!
 Agent READY
-2026-11-13 07:22:42,996 [INFO] [SafetyGuard] Process priority lowered (nice=10).
-2026-11-13 07:22:42,997 [INFO] Agent listening at port 15034
+2026-12-09 14:53:31,247 [INFO] [SafetyGuard] Process priority lowered (nice=10).
+2026-12-09 14:53:31,259 [INFO] Agent listening at port 15034
 
 ==================================================
  [ Agent Initiate ] Resource Check 
@@ -27,11 +27,11 @@ Agent READY
  >>> SYSTEM STATUS: STABLE. STARTING WORKLOAD MONITORING...
 ==================================================
 
-2026-11-13 07:22:45,022 [INFO] [MemoryWorker] Current Heap: 25MB
-2026-11-13 07:22:48,051 [INFO] [MemoryWorker] Current Heap: 50MB
-2026-11-13 07:22:51,081 [INFO] [MemoryWorker] Current Heap: 75MB
-2026-11-13 07:22:54,117 [INFO] [MemoryWorker] Current Heap: 100MB
-2026-11-13 07:22:57,193 [INFO] [MemoryWorker] Current Heap: 125MB
-2026-11-13 07:23:00,226 [INFO] [MemoryWorker] Current Heap: 150MB
-2026-11-13 07:23:00,226 [CRITICAL] [MemoryGuard] Memory limit exceeded (150MB >= 128MB) / (Recommend Over 256MB)
-2026-11-13 07:23:00,226 [CRITICAL] [MemoryGuard] Self-terminating process 3440 to prevent system instability.
+2026-12-09 14:53:37,574 [INFO] [MemoryWorker] Current Heap: 25MB
+2026-12-09 14:53:42,261 [INFO] [MemoryWorker] Current Heap: 50MB
+2026-12-09 14:53:47,284 [INFO] [MemoryWorker] Current Heap: 75MB
+2026-12-09 14:53:51,570 [INFO] [MemoryWorker] Current Heap: 100MB
+2026-12-09 14:53:55,985 [INFO] [MemoryWorker] Current Heap: 125MB
+2026-12-09 14:53:59,880 [INFO] [MemoryWorker] Current Heap: 150MB
+2026-12-09 14:53:59,880 [CRITICAL] [MemoryGuard] Memory limit exceeded (150MB >= 128MB) / (Recommend Over 256MB)
+2026-12-09 14:53:59,881 [CRITICAL] [MemoryGuard] Self-terminating process 61040 to prevent system instability.

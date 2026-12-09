@@ -1,0 +1,11 @@
+start=2026-12-09 14:56:28 pid=62864 MEMORY_LIMIT=512 CPU_MAX_OCCUPY=50 MULTI_THREAD_ENABLE=false
+--- 종료 직전 상태 (2026-12-09 14:58:59) reason=maxsec(150s)
+USER         PID    PPID STAT     ELAPSED COMMAND
+agent-a+   62864   62856 S+         02:31 ./agent-leak-app-x86
+agent-a+   62889   62864 SNl+       02:30 ./agent-leak-app-x86
+    PID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+  62864   62864 S+    0.1  1068 do_wait                agent-leak-app-
+  62889   62889 SNl+  0.0 69224 futex_wait_queue_me    agent-leak-app-
+  62889   62975 SNl+  5.8 69224 do_select              agent-leak-app-
+  62889   62976 SNl+  0.8 69224 do_select              agent-leak-app-
+end=2026-12-09 14:59:00 runtime=151s exit_code=143 reason=maxsec(150s)

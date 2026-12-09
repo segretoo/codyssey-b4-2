@@ -1,0 +1,10 @@
+start=2026-11-13 07:25:33 pid=7366 MEMORY_LIMIT=512 CPU_MAX_OCCUPY=50 MULTI_THREAD_ENABLE=false
+--- 종료 직전 상태 (2026-11-13 07:27:33) reason=maxsec(120s)
+agent-a+  7366  7361  0 07:25 ?        00:00:00 ./agent-leak-app-x86
+agent-a+  7389  7366  1 07:25 ?        00:00:01 ./agent-leak-app-x86
+  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
+ 7366  7366 S     0.0  2232 do_wait                agent-leak-app-
+ 7389  7389 SNl   0.0 479044 futex_do_wait         agent-leak-app-
+ 7389  7465 SNl   0.6 479044 poll_schedule_timeout. agent-leak-app-
+ 7389  7466 SNl   0.8 479044 poll_schedule_timeout. agent-leak-app-
+end=2026-11-13 07:27:34 runtime=120s exit_code=143 reason=maxsec(120s)

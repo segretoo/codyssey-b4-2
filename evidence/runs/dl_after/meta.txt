@@ -1,11 +1,11 @@
-start=2026-11-13 07:39:03 pid=27357 MEMORY_LIMIT=512 CPU_MAX_OCCUPY=50 MULTI_THREAD_ENABLE=false
---- 종료 직전 상태 (2026-11-13 07:40:33) reason=maxsec(90s)
-USER       PID  PPID STAT     ELAPSED COMMAND
-agent-a+ 27357 27352 S          01:30 ./agent-leak-app-x86
-agent-a+ 27380 27357 SNl        01:30 ./agent-leak-app-x86
-  PID   LWP STAT %CPU   RSS WCHAN                  COMMAND
-27357 27357 S     0.0  2232 do_wait                agent-leak-app-
-27380 27380 SNl   0.0 223084 futex_do_wait         agent-leak-app-
-27380 27455 SNl   0.6 223084 poll_schedule_timeout. agent-leak-app-
-27380 27456 SNl   0.8 223084 poll_schedule_timeout. agent-leak-app-
-end=2026-11-13 07:40:34 runtime=90s exit_code=143 reason=maxsec(90s)
+start=2026-12-09 15:01:32 pid=70548 MEMORY_LIMIT=512 CPU_MAX_OCCUPY=50 MULTI_THREAD_ENABLE=false
+--- 종료 직전 상태 (2026-12-09 15:03:03) reason=maxsec(90s)
+USER         PID    PPID STAT     ELAPSED COMMAND
+agent-a+   70548   70540 S+         01:31 ./agent-leak-app-x86
+agent-a+   70570   70548 SNl+       01:30 ./agent-leak-app-x86
+    PID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+  70548   70548 S+    0.1  1024 do_wait                agent-leak-app-
+  70570   70570 SNl+  0.1 197140 futex_wait_queue_me   agent-leak-app-
+  70570   70659 SNl+  1.4 197140 do_select             agent-leak-app-
+  70570   70660 SNl+  0.8 197140 do_select             agent-leak-app-
+end=2026-12-09 15:03:04 runtime=91s exit_code=143 reason=maxsec(90s)

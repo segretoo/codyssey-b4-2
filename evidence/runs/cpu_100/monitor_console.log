@@ -1,579 +1,718 @@
-### 2026-11-13 07:40:34
+### 2026-12-09 15:16:23
 ====== SYSTEM MONITOR RESULT ======
 
 [HEALTH CHECK]
-Checking process 'agent-leak-app'... [OK] (PID: 29927)
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
 Checking port 15034... [FAIL] not LISTEN
-[WARNING] Firewall (ufw/firewalld) is not active
+Checking firewall... [OK]
 [ERROR] Health check failed. Abort.
 (exit=1)
-### 2026-11-13 07:40:35
+### 2026-12-09 15:16:24
 ====== SYSTEM MONITOR RESULT ======
 
 [HEALTH CHECK]
-Checking process 'agent-leak-app'... [OK] (PID: 29927)
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
 Checking port 15034... [OK]
-[WARNING] Firewall (ufw/firewalld) is not active
+Checking firewall... [OK]
 
 [RESOURCE MONITORING]
-CPU Usage : 0.5%
-MEM Usage : 6.4%
-DISK Used : 32%
+CPU Usage : 2.1%
+MEM Usage : 19.6%
+DISK Used : 65%
 PROC CPU  : 0.0% (core 1개 = 100%)
-PROC RSS  : 19.7MB (processes: 2, threads: 2)
+PROC RSS  : 18.8MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (19.6% > 10%)
 
 ====== STATISTICS REPORT ======
 [CPU]
-Average : 0.5%
-Maximum : 0.5% at 2026-11-13 07:40:36
-Minimum : 0.5% at 2026-11-13 07:40:36
+Average : 2.1%
+Maximum : 2.1% at 2026-12-09 15:16:25
+Minimum : 2.1% at 2026-12-09 15:16:25
 [Memory]
-Average : 6.4%
-Maximum : 6.4% at 2026-11-13 07:40:36
-Minimum : 6.4% at 2026-11-13 07:40:36
+Average : 19.6%
+Maximum : 19.6% at 2026-12-09 15:16:25
+Minimum : 19.6% at 2026-12-09 15:16:25
 [Disk]
-Average : 32.0%
-Maximum : 32.0% at 2026-11-13 07:40:36
-Minimum : 32.0% at 2026-11-13 07:40:36
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:25
+Minimum : 65.0% at 2026-12-09 15:16:25
 [Samples]
 Data Points: 1 samples
 
 [INFO] Log appended: /var/log/agent-app/monitor.log
 (exit=0)
-### 2026-11-13 07:40:37
+### 2026-12-09 15:16:26
 ====== SYSTEM MONITOR RESULT ======
 
 [HEALTH CHECK]
-Checking process 'agent-leak-app'... [OK] (PID: 29927)
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
 Checking port 15034... [OK]
-[WARNING] Firewall (ufw/firewalld) is not active
+Checking firewall... [OK]
 
 [RESOURCE MONITORING]
-CPU Usage : 1.0%
-MEM Usage : 6.5%
-DISK Used : 32%
+CPU Usage : 2.1%
+MEM Usage : 19.6%
+DISK Used : 65%
 PROC CPU  : 0.0% (core 1개 = 100%)
-PROC RSS  : 19.8MB (processes: 2, threads: 2)
+PROC RSS  : 18.8MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (19.6% > 10%)
 
 ====== STATISTICS REPORT ======
 [CPU]
-Average : 0.8%
-Maximum : 1.0% at 2026-11-13 07:40:38
-Minimum : 0.5% at 2026-11-13 07:40:36
+Average : 2.1%
+Maximum : 2.1% at 2026-12-09 15:16:25
+Minimum : 2.1% at 2026-12-09 15:16:25
 [Memory]
-Average : 6.5%
-Maximum : 6.5% at 2026-11-13 07:40:38
-Minimum : 6.4% at 2026-11-13 07:40:36
+Average : 19.6%
+Maximum : 19.6% at 2026-12-09 15:16:25
+Minimum : 19.6% at 2026-12-09 15:16:25
 [Disk]
-Average : 32.0%
-Maximum : 32.0% at 2026-11-13 07:40:36
-Minimum : 32.0% at 2026-11-13 07:40:36
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:25
+Minimum : 65.0% at 2026-12-09 15:16:25
 [Samples]
 Data Points: 2 samples
 
 [INFO] Log appended: /var/log/agent-app/monitor.log
 (exit=0)
-### 2026-11-13 07:40:39
+### 2026-12-09 15:16:28
 ====== SYSTEM MONITOR RESULT ======
 
 [HEALTH CHECK]
-Checking process 'agent-leak-app'... [OK] (PID: 29927)
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
 Checking port 15034... [OK]
-[WARNING] Firewall (ufw/firewalld) is not active
+Checking firewall... [OK]
 
 [RESOURCE MONITORING]
-CPU Usage : 1.5%
-MEM Usage : 6.5%
-DISK Used : 32%
-PROC CPU  : 2.0% (core 1개 = 100%)
-PROC RSS  : 19.8MB (processes: 2, threads: 2)
+CPU Usage : 1.1%
+MEM Usage : 19.6%
+DISK Used : 65%
+PROC CPU  : 1.1% (core 1개 = 100%)
+PROC RSS  : 18.8MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (19.6% > 10%)
 
 ====== STATISTICS REPORT ======
 [CPU]
-Average : 1.0%
-Maximum : 1.5% at 2026-11-13 07:40:40
-Minimum : 0.5% at 2026-11-13 07:40:36
+Average : 1.8%
+Maximum : 2.1% at 2026-12-09 15:16:25
+Minimum : 1.1% at 2026-12-09 15:16:29
 [Memory]
-Average : 6.5%
-Maximum : 6.5% at 2026-11-13 07:40:38
-Minimum : 6.4% at 2026-11-13 07:40:36
+Average : 19.6%
+Maximum : 19.6% at 2026-12-09 15:16:25
+Minimum : 19.6% at 2026-12-09 15:16:25
 [Disk]
-Average : 32.0%
-Maximum : 32.0% at 2026-11-13 07:40:36
-Minimum : 32.0% at 2026-11-13 07:40:36
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:25
+Minimum : 65.0% at 2026-12-09 15:16:25
 [Samples]
 Data Points: 3 samples
 
 [INFO] Log appended: /var/log/agent-app/monitor.log
 (exit=0)
-### 2026-11-13 07:40:41
+### 2026-12-09 15:16:30
 ====== SYSTEM MONITOR RESULT ======
 
 [HEALTH CHECK]
-Checking process 'agent-leak-app'... [OK] (PID: 29927)
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
 Checking port 15034... [OK]
-[WARNING] Firewall (ufw/firewalld) is not active
+Checking firewall... [OK]
 
 [RESOURCE MONITORING]
-CPU Usage : 0.5%
-MEM Usage : 6.5%
-DISK Used : 32%
+CPU Usage : 3.1%
+MEM Usage : 19.6%
+DISK Used : 65%
 PROC CPU  : 0.0% (core 1개 = 100%)
-PROC RSS  : 19.8MB (processes: 2, threads: 2)
+PROC RSS  : 18.8MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (19.6% > 10%)
 
 ====== STATISTICS REPORT ======
 [CPU]
-Average : 0.9%
-Maximum : 1.5% at 2026-11-13 07:40:40
-Minimum : 0.5% at 2026-11-13 07:40:36
+Average : 2.1%
+Maximum : 3.1% at 2026-12-09 15:16:31
+Minimum : 1.1% at 2026-12-09 15:16:29
 [Memory]
-Average : 6.5%
-Maximum : 6.5% at 2026-11-13 07:40:38
-Minimum : 6.4% at 2026-11-13 07:40:36
+Average : 19.6%
+Maximum : 19.6% at 2026-12-09 15:16:25
+Minimum : 19.6% at 2026-12-09 15:16:25
 [Disk]
-Average : 32.0%
-Maximum : 32.0% at 2026-11-13 07:40:36
-Minimum : 32.0% at 2026-11-13 07:40:36
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:25
+Minimum : 65.0% at 2026-12-09 15:16:25
 [Samples]
 Data Points: 4 samples
 
 [INFO] Log appended: /var/log/agent-app/monitor.log
 (exit=0)
-### 2026-11-13 07:40:42
+### 2026-12-09 15:16:32
 ====== SYSTEM MONITOR RESULT ======
 
 [HEALTH CHECK]
-Checking process 'agent-leak-app'... [OK] (PID: 29927)
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
 Checking port 15034... [OK]
-[WARNING] Firewall (ufw/firewalld) is not active
+Checking firewall... [OK]
 
 [RESOURCE MONITORING]
-CPU Usage : 1.5%
-MEM Usage : 6.5%
-DISK Used : 32%
-PROC CPU  : 2.0% (core 1개 = 100%)
-PROC RSS  : 19.8MB (processes: 2, threads: 2)
+CPU Usage : 3.1%
+MEM Usage : 19.6%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 18.8MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (19.6% > 10%)
 
 ====== STATISTICS REPORT ======
 [CPU]
-Average : 1.0%
-Maximum : 1.5% at 2026-11-13 07:40:40
-Minimum : 0.5% at 2026-11-13 07:40:36
+Average : 2.3%
+Maximum : 3.1% at 2026-12-09 15:16:31
+Minimum : 1.1% at 2026-12-09 15:16:29
 [Memory]
-Average : 6.5%
-Maximum : 6.5% at 2026-11-13 07:40:38
-Minimum : 6.4% at 2026-11-13 07:40:36
+Average : 19.6%
+Maximum : 19.6% at 2026-12-09 15:16:25
+Minimum : 19.6% at 2026-12-09 15:16:25
 [Disk]
-Average : 32.0%
-Maximum : 32.0% at 2026-11-13 07:40:36
-Minimum : 32.0% at 2026-11-13 07:40:36
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:25
+Minimum : 65.0% at 2026-12-09 15:16:25
 [Samples]
 Data Points: 5 samples
 
 [INFO] Log appended: /var/log/agent-app/monitor.log
 (exit=0)
-### 2026-11-13 07:40:44
+### 2026-12-09 15:16:34
 ====== SYSTEM MONITOR RESULT ======
 
 [HEALTH CHECK]
-Checking process 'agent-leak-app'... [OK] (PID: 29927)
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
 Checking port 15034... [OK]
-[WARNING] Firewall (ufw/firewalld) is not active
+Checking firewall... [OK]
 
 [RESOURCE MONITORING]
-CPU Usage : 0.5%
-MEM Usage : 6.5%
-DISK Used : 32%
-PROC CPU  : 0.0% (core 1개 = 100%)
-PROC RSS  : 19.8MB (processes: 2, threads: 2)
+CPU Usage : 3.2%
+MEM Usage : 19.6%
+DISK Used : 65%
+PROC CPU  : 2.1% (core 1개 = 100%)
+PROC RSS  : 18.8MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (19.6% > 10%)
 
 ====== STATISTICS REPORT ======
 [CPU]
-Average : 0.9%
-Maximum : 1.5% at 2026-11-13 07:40:40
-Minimum : 0.5% at 2026-11-13 07:40:36
+Average : 2.4%
+Maximum : 3.2% at 2026-12-09 15:16:35
+Minimum : 1.1% at 2026-12-09 15:16:29
 [Memory]
-Average : 6.5%
-Maximum : 6.5% at 2026-11-13 07:40:38
-Minimum : 6.4% at 2026-11-13 07:40:36
+Average : 19.6%
+Maximum : 19.6% at 2026-12-09 15:16:25
+Minimum : 19.6% at 2026-12-09 15:16:25
 [Disk]
-Average : 32.0%
-Maximum : 32.0% at 2026-11-13 07:40:36
-Minimum : 32.0% at 2026-11-13 07:40:36
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:25
+Minimum : 65.0% at 2026-12-09 15:16:25
 [Samples]
 Data Points: 6 samples
 
 [INFO] Log appended: /var/log/agent-app/monitor.log
 (exit=0)
-### 2026-11-13 07:40:46
+### 2026-12-09 15:16:36
 ====== SYSTEM MONITOR RESULT ======
 
 [HEALTH CHECK]
-Checking process 'agent-leak-app'... [OK] (PID: 29927)
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
 Checking port 15034... [OK]
-[WARNING] Firewall (ufw/firewalld) is not active
+Checking firewall... [OK]
 
 [RESOURCE MONITORING]
-CPU Usage : 0.0%
-MEM Usage : 6.4%
-DISK Used : 32%
+CPU Usage : 5.1%
+MEM Usage : 19.6%
+DISK Used : 65%
 PROC CPU  : 0.0% (core 1개 = 100%)
-PROC RSS  : 19.8MB (processes: 2, threads: 2)
+PROC RSS  : 18.8MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (19.6% > 10%)
 
 ====== STATISTICS REPORT ======
 [CPU]
-Average : 0.8%
-Maximum : 1.5% at 2026-11-13 07:40:40
-Minimum : 0.0% at 2026-11-13 07:40:47
+Average : 2.8%
+Maximum : 5.1% at 2026-12-09 15:16:37
+Minimum : 1.1% at 2026-12-09 15:16:29
 [Memory]
-Average : 6.5%
-Maximum : 6.5% at 2026-11-13 07:40:38
-Minimum : 6.4% at 2026-11-13 07:40:36
+Average : 19.6%
+Maximum : 19.6% at 2026-12-09 15:16:25
+Minimum : 19.6% at 2026-12-09 15:16:25
 [Disk]
-Average : 32.0%
-Maximum : 32.0% at 2026-11-13 07:40:36
-Minimum : 32.0% at 2026-11-13 07:40:36
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:25
+Minimum : 65.0% at 2026-12-09 15:16:25
 [Samples]
 Data Points: 7 samples
 
 [INFO] Log appended: /var/log/agent-app/monitor.log
 (exit=0)
-### 2026-11-13 07:40:48
+### 2026-12-09 15:16:38
 ====== SYSTEM MONITOR RESULT ======
 
 [HEALTH CHECK]
-Checking process 'agent-leak-app'... [OK] (PID: 29927)
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
 Checking port 15034... [OK]
-[WARNING] Firewall (ufw/firewalld) is not active
+Checking firewall... [OK]
 
 [RESOURCE MONITORING]
-CPU Usage : 0.0%
-MEM Usage : 6.4%
-DISK Used : 32%
+CPU Usage : 2.1%
+MEM Usage : 19.6%
+DISK Used : 65%
 PROC CPU  : 0.0% (core 1개 = 100%)
-PROC RSS  : 19.8MB (processes: 2, threads: 2)
+PROC RSS  : 18.8MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (19.6% > 10%)
 
 ====== STATISTICS REPORT ======
 [CPU]
-Average : 0.7%
-Maximum : 1.5% at 2026-11-13 07:40:40
-Minimum : 0.0% at 2026-11-13 07:40:47
+Average : 2.7%
+Maximum : 5.1% at 2026-12-09 15:16:37
+Minimum : 1.1% at 2026-12-09 15:16:29
 [Memory]
-Average : 6.5%
-Maximum : 6.5% at 2026-11-13 07:40:38
-Minimum : 6.4% at 2026-11-13 07:40:36
+Average : 19.6%
+Maximum : 19.6% at 2026-12-09 15:16:25
+Minimum : 19.6% at 2026-12-09 15:16:25
 [Disk]
-Average : 32.0%
-Maximum : 32.0% at 2026-11-13 07:40:36
-Minimum : 32.0% at 2026-11-13 07:40:36
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:25
+Minimum : 65.0% at 2026-12-09 15:16:25
 [Samples]
 Data Points: 8 samples
 
 [INFO] Log appended: /var/log/agent-app/monitor.log
 (exit=0)
-### 2026-11-13 07:40:50
+### 2026-12-09 15:16:40
 ====== SYSTEM MONITOR RESULT ======
 
 [HEALTH CHECK]
-Checking process 'agent-leak-app'... [OK] (PID: 29927)
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
 Checking port 15034... [OK]
-[WARNING] Firewall (ufw/firewalld) is not active
+Checking firewall... [OK]
 
 [RESOURCE MONITORING]
-CPU Usage : 1.0%
-MEM Usage : 6.4%
-DISK Used : 32%
-PROC CPU  : 0.0% (core 1개 = 100%)
-PROC RSS  : 19.8MB (processes: 2, threads: 2)
+CPU Usage : 2.2%
+MEM Usage : 19.6%
+DISK Used : 65%
+PROC CPU  : 3.2% (core 1개 = 100%)
+PROC RSS  : 18.8MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (19.6% > 10%)
 
 ====== STATISTICS REPORT ======
 [CPU]
-Average : 0.7%
-Maximum : 1.5% at 2026-11-13 07:40:40
-Minimum : 0.0% at 2026-11-13 07:40:47
+Average : 2.7%
+Maximum : 5.1% at 2026-12-09 15:16:37
+Minimum : 1.1% at 2026-12-09 15:16:29
 [Memory]
-Average : 6.5%
-Maximum : 6.5% at 2026-11-13 07:40:38
-Minimum : 6.4% at 2026-11-13 07:40:36
+Average : 19.6%
+Maximum : 19.6% at 2026-12-09 15:16:25
+Minimum : 19.6% at 2026-12-09 15:16:25
 [Disk]
-Average : 32.0%
-Maximum : 32.0% at 2026-11-13 07:40:36
-Minimum : 32.0% at 2026-11-13 07:40:36
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:25
+Minimum : 65.0% at 2026-12-09 15:16:25
 [Samples]
 Data Points: 9 samples
 
 [INFO] Log appended: /var/log/agent-app/monitor.log
 (exit=0)
-### 2026-11-13 07:40:51
+### 2026-12-09 15:16:42
 ====== SYSTEM MONITOR RESULT ======
 
 [HEALTH CHECK]
-Checking process 'agent-leak-app'... [OK] (PID: 29927)
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
 Checking port 15034... [OK]
-[WARNING] Firewall (ufw/firewalld) is not active
+Checking firewall... [OK]
 
 [RESOURCE MONITORING]
-CPU Usage : 2.0%
-MEM Usage : 6.4%
-DISK Used : 32%
-PROC CPU  : 3.0% (core 1개 = 100%)
-PROC RSS  : 19.8MB (processes: 2, threads: 2)
-
-====== STATISTICS REPORT ======
-[CPU]
-Average : 0.8%
-Maximum : 2.0% at 2026-11-13 07:40:52
-Minimum : 0.0% at 2026-11-13 07:40:47
-[Memory]
-Average : 6.5%
-Maximum : 6.5% at 2026-11-13 07:40:38
-Minimum : 6.4% at 2026-11-13 07:40:36
-[Disk]
-Average : 32.0%
-Maximum : 32.0% at 2026-11-13 07:40:36
-Minimum : 32.0% at 2026-11-13 07:40:36
-[Samples]
-Data Points: 10 samples
-
-[INFO] Log appended: /var/log/agent-app/monitor.log
-(exit=0)
-### 2026-11-13 07:40:53
-====== SYSTEM MONITOR RESULT ======
-
-[HEALTH CHECK]
-Checking process 'agent-leak-app'... [OK] (PID: 29927)
-Checking port 15034... [OK]
-[WARNING] Firewall (ufw/firewalld) is not active
-
-[RESOURCE MONITORING]
-CPU Usage : 1.0%
-MEM Usage : 6.4%
-DISK Used : 32%
+CPU Usage : 2.1%
+MEM Usage : 19.6%
+DISK Used : 65%
 PROC CPU  : 0.0% (core 1개 = 100%)
-PROC RSS  : 19.8MB (processes: 2, threads: 2)
+PROC RSS  : 18.8MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (19.6% > 10%)
 
 ====== STATISTICS REPORT ======
 [CPU]
-Average : 0.9%
-Maximum : 2.0% at 2026-11-13 07:40:52
-Minimum : 0.0% at 2026-11-13 07:40:47
+Average : 2.6%
+Maximum : 5.1% at 2026-12-09 15:16:37
+Minimum : 1.1% at 2026-12-09 15:16:29
 [Memory]
-Average : 6.5%
-Maximum : 6.5% at 2026-11-13 07:40:38
-Minimum : 6.4% at 2026-11-13 07:40:47
+Average : 19.6%
+Maximum : 19.6% at 2026-12-09 15:16:25
+Minimum : 19.6% at 2026-12-09 15:16:25
 [Disk]
-Average : 32.0%
-Maximum : 32.0% at 2026-11-13 07:40:38
-Minimum : 32.0% at 2026-11-13 07:40:38
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:25
+Minimum : 65.0% at 2026-12-09 15:16:25
 [Samples]
 Data Points: 10 samples
 
 [INFO] Log appended: /var/log/agent-app/monitor.log
 (exit=0)
-### 2026-11-13 07:40:55
+### 2026-12-09 15:16:44
 ====== SYSTEM MONITOR RESULT ======
 
 [HEALTH CHECK]
-Checking process 'agent-leak-app'... [OK] (PID: 29927)
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
 Checking port 15034... [OK]
-[WARNING] Firewall (ufw/firewalld) is not active
+Checking firewall... [OK]
 
 [RESOURCE MONITORING]
-CPU Usage : 2.5%
-MEM Usage : 6.4%
-DISK Used : 32%
-PROC CPU  : 4.0% (core 1개 = 100%)
-PROC RSS  : 19.8MB (processes: 2, threads: 2)
-
-====== STATISTICS REPORT ======
-[CPU]
-Average : 1.1%
-Maximum : 2.5% at 2026-11-13 07:40:56
-Minimum : 0.0% at 2026-11-13 07:40:47
-[Memory]
-Average : 6.4%
-Maximum : 6.5% at 2026-11-13 07:40:40
-Minimum : 6.4% at 2026-11-13 07:40:47
-[Disk]
-Average : 32.0%
-Maximum : 32.0% at 2026-11-13 07:40:40
-Minimum : 32.0% at 2026-11-13 07:40:40
-[Samples]
-Data Points: 10 samples
-
-[INFO] Log appended: /var/log/agent-app/monitor.log
-(exit=0)
-### 2026-11-13 07:40:57
-====== SYSTEM MONITOR RESULT ======
-
-[HEALTH CHECK]
-Checking process 'agent-leak-app'... [OK] (PID: 29927)
-Checking port 15034... [OK]
-[WARNING] Firewall (ufw/firewalld) is not active
-
-[RESOURCE MONITORING]
-CPU Usage : 1.0%
-MEM Usage : 6.4%
-DISK Used : 32%
+CPU Usage : 2.1%
+MEM Usage : 19.6%
+DISK Used : 65%
 PROC CPU  : 0.0% (core 1개 = 100%)
-PROC RSS  : 19.8MB (processes: 2, threads: 2)
+PROC RSS  : 18.8MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (19.6% > 10%)
 
 ====== STATISTICS REPORT ======
 [CPU]
-Average : 1.0%
-Maximum : 2.5% at 2026-11-13 07:40:56
-Minimum : 0.0% at 2026-11-13 07:40:47
+Average : 2.6%
+Maximum : 5.1% at 2026-12-09 15:16:37
+Minimum : 1.1% at 2026-12-09 15:16:29
 [Memory]
-Average : 6.4%
-Maximum : 6.5% at 2026-11-13 07:40:42
-Minimum : 6.4% at 2026-11-13 07:40:47
+Average : 19.6%
+Maximum : 19.6% at 2026-12-09 15:16:27
+Minimum : 19.6% at 2026-12-09 15:16:27
 [Disk]
-Average : 32.0%
-Maximum : 32.0% at 2026-11-13 07:40:42
-Minimum : 32.0% at 2026-11-13 07:40:42
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:27
+Minimum : 65.0% at 2026-12-09 15:16:27
 [Samples]
 Data Points: 10 samples
 
 [INFO] Log appended: /var/log/agent-app/monitor.log
 (exit=0)
-### 2026-11-13 07:40:58
+### 2026-12-09 15:16:46
 ====== SYSTEM MONITOR RESULT ======
 
 [HEALTH CHECK]
-Checking process 'agent-leak-app'... [OK] (PID: 29927)
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
 Checking port 15034... [OK]
-[WARNING] Firewall (ufw/firewalld) is not active
+Checking firewall... [OK]
 
 [RESOURCE MONITORING]
-CPU Usage : 0.5%
-MEM Usage : 6.4%
-DISK Used : 32%
+CPU Usage : 7.3%
+MEM Usage : 19.6%
+DISK Used : 65%
+PROC CPU  : 3.1% (core 1개 = 100%)
+PROC RSS  : 18.8MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (19.6% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 3.1%
+Maximum : 7.3% at 2026-12-09 15:16:47
+Minimum : 1.1% at 2026-12-09 15:16:29
+[Memory]
+Average : 19.6%
+Maximum : 19.6% at 2026-12-09 15:16:29
+Minimum : 19.6% at 2026-12-09 15:16:29
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:29
+Minimum : 65.0% at 2026-12-09 15:16:29
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 15:16:48
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 19.6%
+DISK Used : 65%
 PROC CPU  : 0.0% (core 1개 = 100%)
-PROC RSS  : 19.8MB (processes: 2, threads: 2)
+PROC RSS  : 18.8MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (19.6% > 10%)
 
 ====== STATISTICS REPORT ======
 [CPU]
-Average : 1.0%
-Maximum : 2.5% at 2026-11-13 07:40:56
-Minimum : 0.0% at 2026-11-13 07:40:47
+Average : 3.2%
+Maximum : 7.3% at 2026-12-09 15:16:47
+Minimum : 2.1% at 2026-12-09 15:16:39
 [Memory]
-Average : 6.4%
-Maximum : 6.5% at 2026-11-13 07:40:43
-Minimum : 6.4% at 2026-11-13 07:40:47
+Average : 19.6%
+Maximum : 19.6% at 2026-12-09 15:16:31
+Minimum : 19.6% at 2026-12-09 15:16:31
 [Disk]
-Average : 32.0%
-Maximum : 32.0% at 2026-11-13 07:40:43
-Minimum : 32.0% at 2026-11-13 07:40:43
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:31
+Minimum : 65.0% at 2026-12-09 15:16:31
 [Samples]
 Data Points: 10 samples
 
 [INFO] Log appended: /var/log/agent-app/monitor.log
 (exit=0)
-### 2026-11-13 07:41:00
+### 2026-12-09 15:16:50
 ====== SYSTEM MONITOR RESULT ======
 
 [HEALTH CHECK]
-Checking process 'agent-leak-app'... [OK] (PID: 29927)
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
 Checking port 15034... [OK]
-[WARNING] Firewall (ufw/firewalld) is not active
+Checking firewall... [OK]
 
 [RESOURCE MONITORING]
-CPU Usage : 1.0%
-MEM Usage : 6.4%
-DISK Used : 32%
+CPU Usage : 4.1%
+MEM Usage : 19.6%
+DISK Used : 65%
+PROC CPU  : 1.0% (core 1개 = 100%)
+PROC RSS  : 18.8MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (19.6% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 3.3%
+Maximum : 7.3% at 2026-12-09 15:16:47
+Minimum : 2.1% at 2026-12-09 15:16:39
+[Memory]
+Average : 19.6%
+Maximum : 19.6% at 2026-12-09 15:16:33
+Minimum : 19.6% at 2026-12-09 15:16:33
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:33
+Minimum : 65.0% at 2026-12-09 15:16:33
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 15:16:52
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 19.6%
+DISK Used : 65%
+PROC CPU  : 1.0% (core 1개 = 100%)
+PROC RSS  : 18.8MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (19.6% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 3.2%
+Maximum : 7.3% at 2026-12-09 15:16:47
+Minimum : 2.1% at 2026-12-09 15:16:39
+[Memory]
+Average : 19.6%
+Maximum : 19.6% at 2026-12-09 15:16:35
+Minimum : 19.6% at 2026-12-09 15:16:35
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:35
+Minimum : 65.0% at 2026-12-09 15:16:35
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 15:16:54
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 2.1%
+MEM Usage : 19.6%
+DISK Used : 65%
 PROC CPU  : 0.0% (core 1개 = 100%)
-PROC RSS  : 19.8MB (processes: 2, threads: 2)
+PROC RSS  : 18.8MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (19.6% > 10%)
 
 ====== STATISTICS REPORT ======
 [CPU]
-Average : 0.9%
-Maximum : 2.5% at 2026-11-13 07:40:56
-Minimum : 0.0% at 2026-11-13 07:40:47
+Average : 3.1%
+Maximum : 7.3% at 2026-12-09 15:16:47
+Minimum : 2.1% at 2026-12-09 15:16:39
 [Memory]
-Average : 6.4%
-Maximum : 6.5% at 2026-11-13 07:40:45
-Minimum : 6.4% at 2026-11-13 07:40:47
+Average : 19.6%
+Maximum : 19.6% at 2026-12-09 15:16:37
+Minimum : 19.6% at 2026-12-09 15:16:37
 [Disk]
-Average : 32.0%
-Maximum : 32.0% at 2026-11-13 07:40:45
-Minimum : 32.0% at 2026-11-13 07:40:45
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:37
+Minimum : 65.0% at 2026-12-09 15:16:37
 [Samples]
 Data Points: 10 samples
 
 [INFO] Log appended: /var/log/agent-app/monitor.log
 (exit=0)
-### 2026-11-13 07:41:02
+### 2026-12-09 15:16:56
 ====== SYSTEM MONITOR RESULT ======
 
 [HEALTH CHECK]
-Checking process 'agent-leak-app'... [OK] (PID: 29927)
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
 Checking port 15034... [OK]
-[WARNING] Firewall (ufw/firewalld) is not active
+Checking firewall... [OK]
 
 [RESOURCE MONITORING]
-CPU Usage : 1.5%
-MEM Usage : 6.4%
-DISK Used : 32%
+CPU Usage : 3.3%
+MEM Usage : 19.6%
+DISK Used : 65%
+PROC CPU  : 3.3% (core 1개 = 100%)
+PROC RSS  : 18.8MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (19.6% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 3.0%
+Maximum : 7.3% at 2026-12-09 15:16:47
+Minimum : 2.1% at 2026-12-09 15:16:39
+[Memory]
+Average : 19.6%
+Maximum : 19.6% at 2026-12-09 15:16:39
+Minimum : 19.6% at 2026-12-09 15:16:39
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:39
+Minimum : 65.0% at 2026-12-09 15:16:39
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 15:16:58
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 3.2%
+MEM Usage : 19.6%
+DISK Used : 65%
 PROC CPU  : 0.0% (core 1개 = 100%)
-PROC RSS  : 19.8MB (processes: 2, threads: 2)
+PROC RSS  : 18.8MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (19.6% > 10%)
 
 ====== STATISTICS REPORT ======
 [CPU]
-Average : 1.1%
-Maximum : 2.5% at 2026-11-13 07:40:56
-Minimum : 0.0% at 2026-11-13 07:40:47
+Average : 3.1%
+Maximum : 7.3% at 2026-12-09 15:16:47
+Minimum : 2.1% at 2026-12-09 15:16:43
 [Memory]
-Average : 6.4%
-Maximum : 6.4% at 2026-11-13 07:40:47
-Minimum : 6.4% at 2026-11-13 07:40:47
+Average : 19.6%
+Maximum : 19.6% at 2026-12-09 15:16:41
+Minimum : 19.6% at 2026-12-09 15:16:41
 [Disk]
-Average : 32.0%
-Maximum : 32.0% at 2026-11-13 07:40:47
-Minimum : 32.0% at 2026-11-13 07:40:47
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:41
+Minimum : 65.0% at 2026-12-09 15:16:41
 [Samples]
 Data Points: 10 samples
 
 [INFO] Log appended: /var/log/agent-app/monitor.log
 (exit=0)
-### 2026-11-13 07:41:04
+### 2026-12-09 15:17:00
 ====== SYSTEM MONITOR RESULT ======
 
 [HEALTH CHECK]
-Checking process 'agent-leak-app'... [OK] (PID: 29927)
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
 Checking port 15034... [OK]
-[WARNING] Firewall (ufw/firewalld) is not active
+Checking firewall... [OK]
 
 [RESOURCE MONITORING]
-CPU Usage : 3.0%
-MEM Usage : 6.3%
-DISK Used : 32%
+CPU Usage : 6.2%
+MEM Usage : 19.6%
+DISK Used : 65%
+PROC CPU  : 0.0% (core 1개 = 100%)
+PROC RSS  : 18.8MB (processes: 2, threads: 2)
+
+[WARNING] MEM threshold exceeded (19.6% > 10%)
+
+====== STATISTICS REPORT ======
+[CPU]
+Average : 3.5%
+Maximum : 7.3% at 2026-12-09 15:16:47
+Minimum : 2.1% at 2026-12-09 15:16:43
+[Memory]
+Average : 19.6%
+Maximum : 19.6% at 2026-12-09 15:16:43
+Minimum : 19.6% at 2026-12-09 15:16:43
+[Disk]
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:43
+Minimum : 65.0% at 2026-12-09 15:16:43
+[Samples]
+Data Points: 10 samples
+
+[INFO] Log appended: /var/log/agent-app/monitor.log
+(exit=0)
+### 2026-12-09 15:17:02
+====== SYSTEM MONITOR RESULT ======
+
+[HEALTH CHECK]
+Checking process 'agent-leak-app'... [OK] (PID: 73194)
+Checking port 15034... [OK]
+Checking firewall... [OK]
+
+[RESOURCE MONITORING]
+CPU Usage : 4.3%
+MEM Usage : 20.3%
+DISK Used : 65%
 PROC CPU  : 0.0% (core 1개 = 100%)
 PROC RSS  : 0.0MB (processes: 2, threads: 0)
 
+[WARNING] MEM threshold exceeded (20.3% > 10%)
+
 ====== STATISTICS REPORT ======
 [CPU]
-Average : 1.4%
-Maximum : 3.0% at 2026-11-13 07:41:05
-Minimum : 0.0% at 2026-11-13 07:40:49
+Average : 3.7%
+Maximum : 7.3% at 2026-12-09 15:16:47
+Minimum : 2.1% at 2026-12-09 15:16:45
 [Memory]
-Average : 6.4%
-Maximum : 6.4% at 2026-11-13 07:40:49
-Minimum : 6.3% at 2026-11-13 07:41:05
+Average : 19.7%
+Maximum : 20.3% at 2026-12-09 15:17:03
+Minimum : 19.6% at 2026-12-09 15:16:45
 [Disk]
-Average : 32.0%
-Maximum : 32.0% at 2026-11-13 07:40:49
-Minimum : 32.0% at 2026-11-13 07:40:49
+Average : 65.0%
+Maximum : 65.0% at 2026-12-09 15:16:45
+Minimum : 65.0% at 2026-12-09 15:16:45
 [Samples]
 Data Points: 10 samples
 
 [INFO] Log appended: /var/log/agent-app/monitor.log
 (exit=0)
-2026-11-13 07:41:06 [post] monitor 재실행(종료 후 헬스체크):
+2026-12-09 15:17:04 [post] monitor 재실행(종료 후 헬스체크):
 ====== SYSTEM MONITOR RESULT ======
 
 [HEALTH CHECK]
 Checking process 'agent-leak-app'... [FAIL] not running
 Checking port 15034... [FAIL] not LISTEN
-[WARNING] Firewall (ufw/firewalld) is not active
+Checking firewall... [OK]
 [ERROR] Health check failed. Abort.
 (exit=1)
