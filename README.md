@@ -78,7 +78,6 @@ codyssey-b4-2/
 ├── 03_issue_deadlock.md       # 이슈 리포트: Deadlock
 ├── 04_B4-1_B4-2_연관성_점검.md  # 4-1 monitor.sh 연결·보강 정리
 ├── 05_analysis_scheduling.md  # 보너스: 스케줄링 추론
-├── 06_평가항목_대응표.md        # 체크리스트 항목별로 어디를 보면 되는지
 ├── tools/
 │   ├── monitor_b42.sh         # 4-1 monitor.sh + 프로세스 트리 RSS/PCPU/THREADS
 │   ├── run_case.sh            # 케이스 1건 실행 + 관제 + 스냅샷 수집
@@ -94,6 +93,17 @@ codyssey-b4-2/
 - `monitor_b42.sh`: 4-1 `monitor.sh`를 수정하지 않고 복사해 항목만 덧붙인 파일입니다. 4-1 원본은 그대로 둡니다.
 - `evidence/runs/<label>/`: `app.stdout`(앱 출력), `monitor.log`(관제), `snapshots.txt`(`top`/`ps -L` 반복 캡처), `meta.txt`(시작·종료·종료코드)가 한 세트입니다.
 - `evidence/runs_sandbox/`: 리포트에서 "샌드박스"라고 표시한 값만 여기서 인용합니다.
+
+## 증거 찾아보기
+
+장애별로 먼저 볼 곳과 원본 증거 위치입니다. 증거 파일이 각각 무엇인지는 [`evidence/README.md`](evidence/README.md)에 정리했습니다.
+
+| 장애 | 먼저 볼 곳 | 원본 증거 |
+|---|---|---|
+| 메모리 누수 | [Issue #1](https://github.com/segretoo/codyssey-b4-2/issues/1) 2장 | `evidence/runs/oom_256` (RSS 추이, 종료 로그) |
+| CPU 과점유 | [Issue #2](https://github.com/segretoo/codyssey-b4-2/issues/2) 2-3 | `evidence/runs/cpu_100`, 캡처 `screenshots/03_*` |
+| 교착상태 | [Issue #3](https://github.com/segretoo/codyssey-b4-2/issues/3) 2장 | `evidence/runs/dl_before`, 스택 `runs_sandbox/dl_stack` |
+| 스케줄링 | [Issue #4](https://github.com/segretoo/codyssey-b4-2/issues/4) | `evidence/runs/dl_after/app.stdout` |
 
 ## 학습 목표 & 설명
 
