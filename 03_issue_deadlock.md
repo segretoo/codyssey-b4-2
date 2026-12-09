@@ -75,6 +75,27 @@ agent-a+   74431   74406 SNl+       01:39 ./agent-leak-app-x86
 
 (`ps -L`, 종료 직전 `evidence/runs/dl_before/meta.txt`. **자식 프로세스의 스레드 3개가 모두 `futex_wait_queue_me`** 에서 잠들어 있고 CPU를 쓰지 않습니다. 교착 전인 15:18:02 스냅샷에서는 워커 스레드 2개가 `do_select`였다가, 락을 기다리기 시작한 뒤 `futex_wait_queue_me`로 바뀐 것입니다.)
 
+### 2-2b. 스레드 스택 트레이스 (샌드박스 보조 증거)
+
+교착 시점의 스레드 스택을 수집했습니다. VM이 아니라 **샌드박스(Ubuntu 24.04)에서 같은 설정으로 재현**해 교착 후 약 16초 시점에 `gdb -p <PID> -batch -ex "thread apply all bt"`로 얻은 결과입니다 (`evidence/runs_sandbox/dl_stack/`).
+
+```
+Thread 3 (LWP 492):  #4 __new_sem_wait_slow64   #5 PyThread_acquire_lock_timed   (futex_word=0x12459900)
+Thread 2 (LWP 493):  #4 __new_sem_wait_slow64   #5 PyThread_acquire_lock_timed   (futex_word=0x12469b80)
+Thread 1 (LWP 491):  #4 __new_sem_wait_slow64   #5 PyThread_acquire_lock_timed   (futex_word=0x7fa798000b70)
+```
+
+| 스레드 | 맨 위 프레임 | 대기 대상 |
+|---|---|---|
+| LWP 492 (워커) | futex 대기 → 락 획득 함수 | 락 `0x12459900` |
+| LWP 493 (워커) | futex 대기 → 락 획득 함수 | 락 `0x12469b80` |
+| LWP 491 (메인) | futex 대기 → 락 획득 함수 | 락 `0x7fa798000b70` |
+
+- 세 스레드 모두 **락을 얻으려고 기다리는 중**(`PyThread_acquire_lock_timed` → `sem_wait` → futex)이고 실행 중인 스레드가 없습니다.
+- 두 워커가 **서로 다른 락**(`0x12459900`, `0x12469b80`)을 기다립니다. 앱 로그의 `Shared_Memory_A`, `Socket_Pool_B` 두 자원을 각자 기다린다는 로그와 맞는 결과입니다. 다만 주소와 로그 자원 이름의 1:1 대응은 소스를 보지 않아 **확인하지 못한 추론**입니다.
+- 커널 쪽 스택(`/proc/<tid>/stack`)도 세 스레드 모두 `futex_wait`입니다.
+- 이 앱은 Python으로 만들어져 있어 gdb로는 C 수준 프레임까지만 보이고, 어떤 코드 줄에서 기다리는지는 알 수 없습니다. 앱 내부 구조를 보는 도구는 쓰지 않았습니다(리버스 엔지니어링 금지 규칙).
+
 ![자원 대기 그래프와 CPU 정체](evidence/charts/03_deadlock.png)
 
 > WCHAN 이름은 커널 버전에 따라 다릅니다. 이 VM(kernel 5.15)은 `futex_wait_queue_me`, 샌드박스(kernel 6.x)에서는 `futex_do_wait`로 나왔고 둘 다 같은 futex 대기입니다. 또 다른 계정(`moon`)에서 `ps -L`을 실행하면 WCHAN이 `-`로만 보입니다(스크린샷 `evidence/screenshots/05_dl_ps_L_nonowner.png`). 다른 사용자 소유 프로세스의 커널 대기 함수는 숨겨지는 권한 제한이라, 위 WCHAN 값은 앱 소유자(`agent-admin`) 계정으로 수집한 `snapshots.txt` 기준입니다.

@@ -1,0 +1,10 @@
+### ps -L (pid lwp stat wchan)
+  PID   LWP STAT WCHAN                  COMMAND
+  491   491 SNl  futex_do_wait          agent-leak-app-
+  491   492 SNl  futex_do_wait          agent-leak-app-
+  491   493 SNl  futex_do_wait          agent-leak-app-
+
+### /proc/<tid>/stack (kernel)
+tid=491: [<0>] futex_do_wait+0x4a/0x80 [<0>] __futex_wait+0xc0/0x130 [<0>] futex_wait+0xb8/0x170 [<0>] do_futex+0xfd/0x250 
+tid=492: [<0>] futex_do_wait+0x4a/0x80 [<0>] __futex_wait+0xc0/0x130 [<0>] futex_wait+0xb8/0x170 [<0>] do_futex+0xfd/0x250 
+tid=493: [<0>] futex_do_wait+0x4a/0x80 [<0>] __futex_wait+0xc0/0x130 [<0>] futex_wait+0xb8/0x170 [<0>] do_futex+0xfd/0x250 

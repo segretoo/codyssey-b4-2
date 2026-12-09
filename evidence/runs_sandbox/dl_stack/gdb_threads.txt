@@ -1,0 +1,27 @@
+Thread 3 (Thread 0x7fa79d7ff6c0 (LWP 492) "agent-leak-app-"):
+#0  0x00007fa79ea98e31 in __futex_abstimed_wait_common64
+#1  __futex_abstimed_wait_common
+#2  __GI___futex_abstimed_wait_cancelable64
+#3  0x00007fa79eaa4fdf in do_futex_wait
+#4  0x00007fa79eaa5078 in __new_sem_wait_slow64
+#5  0x00007fa79e61dcec in PyThread_acquire_lock_timed
+#6  0x00007fa79e6846f0 in ?? () from /tmp/_MEIfUvxCP/libpython3.10.so.1.0
+#7  0x00007fa79e68489e in ?? () from /tmp/_MEIfUvxCP/libpython3.10.so.1.0
+Thread 2 (Thread 0x7fa79cffe6c0 (LWP 493) "agent-leak-app-"):
+#0  0x00007fa79ea98e31 in __futex_abstimed_wait_common64
+#1  __futex_abstimed_wait_common
+#2  __GI___futex_abstimed_wait_cancelable64
+#3  0x00007fa79eaa4fdf in do_futex_wait
+#4  0x00007fa79eaa5078 in __new_sem_wait_slow64
+#5  0x00007fa79e61dcec in PyThread_acquire_lock_timed
+#6  0x00007fa79e6846f0 in ?? () from /tmp/_MEIfUvxCP/libpython3.10.so.1.0
+#7  0x00007fa79e68489e in ?? () from /tmp/_MEIfUvxCP/libpython3.10.so.1.0
+Thread 1 (Thread 0x7fa79ed19080 (LWP 491) "agent-leak-app-"):
+#0  0x00007fa79ea98e31 in __futex_abstimed_wait_common64
+#1  __futex_abstimed_wait_common
+#2  __GI___futex_abstimed_wait_cancelable64
+#3  0x00007fa79eaa4fdf in do_futex_wait
+#4  0x00007fa79eaa5078 in __new_sem_wait_slow64
+#5  0x00007fa79e61dcec in PyThread_acquire_lock_timed
+#6  0x00007fa79e6846f0 in ?? () from /tmp/_MEIfUvxCP/libpython3.10.so.1.0
+#7  0x00007fa79e68489e in ?? () from /tmp/_MEIfUvxCP/libpython3.10.so.1.0

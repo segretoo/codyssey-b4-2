@@ -1,0 +1,4 @@
+# gdb 'thread apply all bt' 에서 읽은 각 스레드의 futex 대기 주소 (서로 다른 락/세마포어를 기다림)
+LWP 491 (main)   futex_word=0x7fa798000b70
+LWP 492 (worker) futex_word=0x12459900
+LWP 493 (worker) futex_word=0x12469b80
